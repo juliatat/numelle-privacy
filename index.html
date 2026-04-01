@@ -1,141 +1,249 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Политика конфиденциальности Num.elle</title>
     <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; max-width: 800px; margin: auto; }
-        h1, h2, h3 { color: #333; }
-        h1 { text-align: center; margin-bottom: 40px; }
-        h2 { margin-top: 30px; }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+            color: #222;
+        }
+        h1, h2, h3 { color: #222; }
+        h1 { text-align: center; margin-bottom: 32px; }
+        h2 { margin-top: 28px; border-top: 1px solid #e5e5e5; padding-top: 20px; }
+        h3 { margin-top: 20px; }
         p { margin: 10px 0; }
-        ul { margin: 10px 0 20px 20px; }
+        ul { margin: 8px 0 18px 20px; }
+        .meta { color: #555; }
+        .note { background: #f8f8f8; border-left: 4px solid #ccc; padding: 10px 12px; }
     </style>
 </head>
 <body>
 
 <h1>Политика конфиденциальности Telegram-бота «Num.elle»</h1>
+<p class="meta"><strong>Дата вступления в силу:</strong> 27.03.2026</p>
 
-<h2>Дата вступления в силу: 27.02.2026</h2>
+<div class="note">
+    Настоящая политика описывает, какие данные обрабатывает бот, на каких основаниях,
+    в каких целях, как долго хранятся данные, кому они могут передаваться, и какие
+    права есть у пользователя в рамках GDPR.
+</div>
 
-<h2>🇵🇱 Wersja Polska</h2>
+<h2>🇵🇱 Wersja polska</h2>
 
 <h3>1. Administrator danych</h3>
-<p>Administratorem danych osobowych jest: Yuliya Malko<br>
-    Miejsce prowadzenia działalności: Polska<br>
-    Email kontaktowy: julia.malko.tataritskaya@gmail.com</p>
-<p>Dane przetwarzane są zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (GDPR). Bot działa na platformie Telegram.</p>
+<p>
+    Administratorem danych osobowych jest: <strong>Yuliya Malko</strong><br />
+    Miejsce prowadzenia działalności: Polska<br />
+    E-mail kontaktowy: <strong>julia.malko.tataritskaya@gmail.com</strong>
+</p>
+<p>
+    Dane są przetwarzane zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (GDPR).
+    Bot działa na platformie Telegram i korzysta z infrastruktury zewnętrznych dostawców hostingu i bazy danych.
+</p>
 
-<h3>2. Zakres zbieranych danych</h3>
+<h3>2. Kategorie przetwarzanych danych</h3>
+<p>Bot przetwarza następujące dane:</p>
 <ul>
-    <li>Imię</li>
-    <li>Data urodzenia</li>
-    <li>Telegram ID</li>
-    <li>Nazwa użytkownika (jeśli dostępna)</li>
-    <li>Data rejestracji</li>
-    <li>Status zgody</li>
-    <li>Status powiadomień</li>
+    <li>Telegram ID (identyfikator użytkownika w Telegramie)</li>
+    <li>Imię podane przez użytkownika</li>
+    <li>Data urodzenia podana przez użytkownika</li>
+    <li>Strefa czasowa (wybrana ręcznie lub wyliczona z lokalizacji)</li>
+    <li>Godzina wysyłki dziennego raportu</li>
+    <li>Statusy subskrypcji raportów (dzienny/miesięczny/rocznicowy)</li>
+    <li>Status aktywności użytkownika (np. zablokowanie bota w Telegram)</li>
+    <li>Techniczne znaczniki stanu wysyłek (idempotencja raportów: klucze dnia/miesiąca/roku)</li>
+    <li>Data utworzenia rekordu</li>
 </ul>
-<p>Bot nie zbiera danych wrażliwych ani danych finansowych.</p>
 
-<h3>3. Cel przetwarzania</h3>
+<p><strong>Dane, których bot nie przechowuje:</strong></p>
 <ul>
-    <li>Wykonania obliczeń numerologicznych</li>
-    <li>Wysyłania codziennych powiadomień</li>
-    <li>Zapewnienia prawidłowego działania bota</li>
+    <li>hasła, dane finansowe, dane dokumentów tożsamości</li>
+    <li>dokładne współrzędne GPS (lokalizacja służy tylko do wyznaczenia strefy czasowej)</li>
+    <li>treści prywatnych rozmów użytkownika poza interakcją z botem</li>
 </ul>
-<p>Dane nie są sprzedawane ani wykorzystywane do celów marketingowych.</p>
 
-<h3>4. Podstawa prawna</h3>
-<p>Art. 6 ust. 1 lit. a GDPR — zgoda użytkownika. Użytkownik wyraża zgodę przed rozpoczęciem korzystania z bota.</p>
+<h3>3. Cele i podstawa prawna przetwarzania</h3>
+<ul>
+    <li>świadczenie usługi bota i generowanie raportów numerologicznych (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>obsługa harmonogramu i wysyłek raportów (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>obsługa zgody użytkownika przy rozpoczęciu korzystania z bota (art. 6 ust. 1 lit. a GDPR)</li>
+    <li>zapewnienie bezpieczeństwa i stabilności działania (logi techniczne, obsługa błędów) (art. 6 ust. 1 lit. f GDPR)</li>
+</ul>
+<p>Dane nie są sprzedawane i nie są wykorzystywane do marketingu podmiotów trzecich.</p>
+
+<h3>4. Odbiorcy danych i transfer poza EOG</h3>
+<p>Dane mogą być przetwarzane przez:</p>
+<ul>
+    <li>Telegram (operator platformy komunikacyjnej)</li>
+    <li>dostawcę hostingu aplikacji</li>
+    <li>dostawcę bazy danych</li>
+</ul>
+<p>
+    W przypadku transferu danych poza EOG stosowane są mechanizmy zgodne z GDPR
+    (np. standardowe klauzule umowne, jeśli wymagane).
+</p>
 
 <h3>5. Okres przechowywania danych</h3>
-<p>Dane przechowywane są do momentu: usunięcia ich przez użytkownika lub zakończenia działania bota.</p>
+<ul>
+    <li>dane konta użytkownika: do usunięcia przez użytkownika lub zakończenia usługi</li>
+    <li>dane harmonogramu i statusów raportów: do momentu usunięcia konta lub dezaktywacji funkcji</li>
+    <li>logi techniczne: przez okres niezbędny do utrzymania bezpieczeństwa i diagnozy błędów</li>
+</ul>
 
 <h3>6. Prawa użytkownika</h3>
+<p>Użytkownik ma prawo do:</p>
 <ul>
-    <li>Dostęp do danych (Art. 15 GDPR)</li>
-    <li>Sprostowanie danych (Art. 16)</li>
-    <li>Usunięcie danych (Art. 17)</li>
-    <li>Ograniczenie przetwarzania (Art. 18)</li>
-    <li>Przenoszenie danych (Art. 20)</li>
-    <li>Wniesienie sprzeciwu (Art. 21)</li>
+    <li>dostępu do danych (art. 15 GDPR)</li>
+    <li>sprostowania danych (art. 16 GDPR)</li>
+    <li>usunięcia danych (art. 17 GDPR)</li>
+    <li>ograniczenia przetwarzania (art. 18 GDPR)</li>
+    <li>przenoszenia danych (art. 20 GDPR)</li>
+    <li>wniesienia sprzeciwu (art. 21 GDPR)</li>
+    <li>cofnięcia zgody w dowolnym momencie (bez wpływu na zgodność wcześniejszego przetwarzania)</li>
 </ul>
-<p>Użytkownik ma prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (PUODO).</p>
+<p>
+    Aby skorzystać z praw, skontaktuj się mailowo:
+    <strong>julia.malko.tataritskaya@gmail.com</strong>.
+</p>
+<p>
+    Użytkownik ma również prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (PUODO).
+</p>
 
-<h3>7. Przekazywanie danych</h3>
-<p>Dane nie są przekazywane osobom trzecim, z wyjątkiem:</p>
+<h3>7. Zautomatyzowane podejmowanie decyzji</h3>
+<p>
+    Bot korzysta z automatycznych reguł do generowania raportów i harmonogramów wysyłki.
+    Profilowanie nie wywołuje skutków prawnych ani podobnie istotnych wobec użytkownika.
+</p>
+
+<h3>8. Bezpieczeństwo danych</h3>
 <ul>
-    <li>Dostawców usług hostingowych (jeśli dotyczy)</li>
-    <li>Platformy Telegram jako dostawcy infrastruktury komunikacyjnej</li>
+    <li>dostęp do danych ograniczony do administratora i uprawnionych usług technicznych</li>
+    <li>wykorzystanie szyfrowanych połączeń i narzędzi infrastrukturalnych dostawców</li>
+    <li>minimalizacja danych do zakresu niezbędnego dla działania usługi</li>
 </ul>
-<p>Jeżeli dane przetwarzane są poza EOG, odbywa się to zgodnie z wymogami GDPR dotyczącymi transferów międzynarodowych.</p>
 
-<h3>8. Charakter usługi</h3>
-<p>Bot ma charakter informacyjno-rozrywkowy i nie stanowi porady prawnej, medycznej ani finansowej.</p>
+<h3>9. Charakter usługi</h3>
+<p>
+    Bot ma charakter informacyjno-rozrywkowy. Treści nie stanowią porady medycznej, prawnej,
+    finansowej ani psychologicznej.
+</p>
 
-<h3>9. Zmiany polityki</h3>
-<p>Administrator może aktualizować niniejszą politykę. Aktualna wersja będzie dostępna w bocie.</p>
+<h3>10. Zmiany polityki</h3>
+<p>
+    Administrator może aktualizować politykę. Aktualna wersja będzie publikowana pod
+    aktualnym linkiem polityki prywatności.
+</p>
 
 <h2>Русская версия</h2>
 
 <h3>1. Оператор персональных данных</h3>
-<p>Оператором является: Малько Юлия<br>
-    Место деятельности: Республика Польша<br>
-    Email: julia.malko.tataritskaya@gmail.com</p>
-<p>Обработка данных осуществляется в соответствии с Регламентом ЕС 2016/679 (GDPR). Бот функционирует на платформе Telegram.</p>
+<p>
+    Оператор: <strong>Yuliya Malko</strong><br />
+    Место деятельности: Республика Польша<br />
+    Контактный e-mail: <strong>julia.malko.tataritskaya@gmail.com</strong>
+</p>
+<p>
+    Обработка осуществляется в соответствии с Регламентом (ЕС) 2016/679 (GDPR).
+    Бот работает на платформе Telegram и использует инфраструктуру внешних поставщиков
+    хостинга и базы данных.
+</p>
 
-<h3>2. Какие данные собираются</h3>
+<h3>2. Какие данные обрабатываются</h3>
+<p>Бот обрабатывает следующие данные:</p>
 <ul>
-    <li>Имя</li>
-    <li>Дата рождения</li>
-    <li>Telegram ID</li>
-    <li>Username (если доступен)</li>
-    <li>Дата регистрации</li>
-    <li>Статус согласия</li>
-    <li>Статус уведомлений</li>
+    <li>Telegram ID пользователя</li>
+    <li>Имя, введённое пользователем</li>
+    <li>Дата рождения, введённая пользователем</li>
+    <li>Часовой пояс (выбран вручную или рассчитан по геолокации)</li>
+    <li>Время ежедневной рассылки</li>
+    <li>Статусы подписки на отчёты (ежедневный/ежемесячный/годовой)</li>
+    <li>Статус активности пользователя (например, блокировка бота в Telegram)</li>
+    <li>Технические ключи состояний отправок (день/месяц/год) для предотвращения дублей</li>
+    <li>Дата создания записи</li>
 </ul>
-<p>Финансовые и чувствительные данные не собираются.</p>
 
-<h3>3. Цели обработки</h3>
+<p><strong>Бот не хранит:</strong></p>
 <ul>
-    <li>Проведения нумерологических расчётов</li>
-    <li>Отправки ежедневных уведомлений</li>
-    <li>Обеспечения работы бота</li>
+    <li>пароли, платёжные реквизиты, паспортные данные</li>
+    <li>точные GPS-координаты (локация используется только для определения таймзоны)</li>
+    <li>историю личной переписки вне взаимодействия с ботом</li>
 </ul>
-<p>Данные не продаются и не используются для рекламы.</p>
 
-<h3>4. Правовое основание</h3>
-<p>Обработка осуществляется на основании согласия пользователя (ст. 6(1)(a) GDPR). Согласие даётся перед началом использования бота.</p>
+<h3>3. Цели и правовые основания обработки</h3>
+<ul>
+    <li>предоставление функциональности бота и нумерологических расчётов (ст. 6(1)(b) GDPR)</li>
+    <li>настройка и отправка запланированных сообщений (ст. 6(1)(b) GDPR)</li>
+    <li>получение согласия пользователя при старте использования (ст. 6(1)(a) GDPR)</li>
+    <li>обеспечение безопасности и стабильности сервиса (технические логи, обработка ошибок) (ст. 6(1)(f) GDPR)</li>
+</ul>
+<p>Данные не продаются и не используются для рекламы третьих лиц.</p>
 
-<h3>5. Срок хранения</h3>
-<p>Данные хранятся до удаления пользователем или прекращения работы бота.</p>
+<h3>4. Кому могут передаваться данные</h3>
+<p>Данные могут обрабатываться следующими категориями получателей:</p>
+<ul>
+    <li>Telegram (платформа обмена сообщениями)</li>
+    <li>провайдер хостинга приложения</li>
+    <li>провайдер базы данных</li>
+</ul>
+<p>
+    При трансграничной передаче применяются механизмы защиты данных, соответствующие GDPR
+    (в т.ч. стандартные договорные положения, если это требуется).
+</p>
+
+<h3>5. Срок хранения данных</h3>
+<ul>
+    <li>данные профиля: до удаления по запросу пользователя или прекращения работы сервиса</li>
+    <li>настройки рассылок и статусы отправок: до удаления аккаунта или отключения функционала</li>
+    <li>технические логи: в течение срока, необходимого для безопасности и диагностики сбоев</li>
+</ul>
 
 <h3>6. Права пользователя</h3>
+<p>Пользователь имеет право на:</p>
 <ul>
-    <li>Доступ к данным</li>
-    <li>Исправление</li>
-    <li>Удаление («право быть забытым»)</li>
-    <li>Ограничение обработки</li>
-    <li>Перенос данных</li>
-    <li>Возражение против обработки</li>
+    <li>доступ к данным</li>
+    <li>исправление данных</li>
+    <li>удаление данных</li>
+    <li>ограничение обработки</li>
+    <li>переносимость данных</li>
+    <li>возражение против обработки</li>
+    <li>отзыв согласия в любой момент (без влияния на законность обработки до отзыва)</li>
 </ul>
-<p>Пользователь также имеет право подать жалобу в надзорный орган Польши (PUODO).</p>
+<p>
+    Для реализации прав: <strong>julia.malko.tataritskaya@gmail.com</strong>.
+</p>
+<p>
+    Пользователь также вправе подать жалобу в надзорный орган Польши (PUODO).
+</p>
 
-<h3>7. Передача данных</h3>
-<p>Данные не передаются третьим лицам, кроме:</p>
+<h3>7. Автоматизированная обработка</h3>
+<p>
+    Бот использует автоматические правила для формирования отчётов и расписаний отправки.
+    Такая обработка не влечёт юридически значимых последствий для пользователя.
+</p>
+
+<h3>8. Безопасность</h3>
 <ul>
-    <li>Хостинг-провайдера (если применимо)</li>
-    <li>Платформы Telegram</li>
+    <li>доступ к данным ограничен оператором и технически необходимыми сервисами</li>
+    <li>используются защищённые каналы и инфраструктурные механизмы поставщиков</li>
+    <li>применяется принцип минимизации данных</li>
 </ul>
-<p>При трансграничной передаче данные защищаются в соответствии с требованиями GDPR.</p>
 
-<h3>8. Характер сервиса</h3>
-<p>Бот носит информационно-развлекательный характер и не является профессиональной консультацией.</p>
+<h3>9. Характер сервиса</h3>
+<p>
+    Бот носит информационно-развлекательный характер и не является медицинской, юридической,
+    финансовой или психологической консультацией.
+</p>
 
-<h3>9. Изменения политики</h3>
-<p>Оператор вправе обновлять настоящую политику. Актуальная версия доступна в боте.</p>
+<h3>10. Изменения политики</h3>
+<p>
+    Оператор может обновлять политику. Актуальная версия публикуется по текущей ссылке политики.
+</p>
 
 </body>
 </html>
