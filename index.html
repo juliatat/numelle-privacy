@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Политика конфиденциальности Telegram-бота Num.elle — GDPR, обработка персональных данных." />
     <title>Политика конфиденциальности Num.elle</title>
     <style>
         body {
@@ -14,235 +15,551 @@
             color: #222;
         }
         h1, h2, h3 { color: #222; }
-        h1 { text-align: center; margin-bottom: 32px; }
-        h2 { margin-top: 28px; border-top: 1px solid #e5e5e5; padding-top: 20px; }
-        h3 { margin-top: 20px; }
+        h1 { text-align: center; margin-bottom: 12px; font-size: 1.6rem; }
+        h2 { margin-top: 28px; border-top: 1px solid #e5e5e5; padding-top: 20px; font-size: 1.25rem; }
+        h3 { margin-top: 20px; font-size: 1.05rem; }
         p { margin: 10px 0; }
         ul { margin: 8px 0 18px 20px; }
-        .meta { color: #555; }
-        .note { background: #f8f8f8; border-left: 4px solid #ccc; padding: 10px 12px; }
+        li { margin: 4px 0; }
+        .meta { color: #555; text-align: center; margin-bottom: 28px; }
+        .intro {
+            background: #f8f8f8;
+            border-left: 4px solid #ccc;
+            padding: 12px 14px;
+            margin: 20px 0 28px;
+        }
+        a { color: #2563eb; }
+        .lang-nav { text-align: center; margin: 16px 0 24px; }
+        .lang-nav a { margin: 0 10px; }
+        strong { font-weight: 600; }
     </style>
 </head>
 <body>
 
 <h1>Политика конфиденциальности Telegram-бота «Num.elle»</h1>
-<p class="meta"><strong>Дата вступления в силу:</strong> 27.03.2026</p>
+<p class="meta">Дата вступления в силу: <strong>17.08.2026</strong></p>
 
-<div class="note">
-    Настоящая политика описывает, какие данные обрабатывает бот, на каких основаниях,
-    в каких целях, как долго хранятся данные, кому они могут передаваться, и какие
-    права есть у пользователя в рамках GDPR.
+<div class="intro">
+    <p>
+        Настоящая политика описывает, как Telegram-бот «Num.elle» (далее — <strong>Бот</strong>)
+        обрабатывает персональные данные пользователей <strong>независимо от страны проживания
+        или гражданства</strong>.
+    </p>
+    <p>
+        Обработка осуществляется в соответствии с <strong>Регламентом (ЕС) 2016/679 (GDPR)</strong>
+        и применимым законодательством Республики Польша (в т.ч. законом
+        <em>o ochronie danych osobowych</em>).
+    </p>
+    <p>
+        Используя Бот и нажимая «Согласен» при регистрации, вы подтверждаете, что ознакомились
+        с настоящей политикой.
+    </p>
 </div>
 
-<h2>🇵🇱 Wersja polska</h2>
+<p class="lang-nav">
+    <a href="#pl">🇵🇱 Polski</a>
+    ·
+    <a href="#ru">🇷🇺 Русский</a>
+</p>
+
+<!-- ===================== POLISH ===================== -->
+
+<h2 id="pl">🇵🇱 Wersja polska</h2>
 
 <h3>1. Administrator danych</h3>
 <p>
-    Administratorem danych osobowych jest: <strong>Yuliya Malko</strong><br />
-    Miejsce prowadzenia działalności: Polska<br />
-    E-mail kontaktowy: <strong>julia.malko.tataritskaya@gmail.com</strong>
+    <strong>Administratorem danych osobowych jest:</strong> Yuliya Malko<br />
+    <strong>Miejsce prowadzenia działalności:</strong> Polska<br />
+    <strong>E-mail kontaktowy:</strong> <a href="mailto:julia.malko.tataritskaya@gmail.com">julia.malko.tataritskaya@gmail.com</a>
 </p>
 <p>
-    Dane są przetwarzane zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (GDPR).
-    Bot działa na platformie Telegram i korzysta z infrastruktury zewnętrznych dostawców hostingu i bazy danych.
+    Bot działa na platformie <strong>Telegram</strong> i korzysta z infrastruktury zewnętrznych
+    dostawców (hosting aplikacji, baza danych). Administrator nie sprzedaje danych osobowych
+    i nie wykorzystuje ich do reklamy podmiotów trzecich.
 </p>
 
 <h3>2. Kategorie przetwarzanych danych</h3>
-<p>Bot przetwarza następujące dane:</p>
+<p>Bot przetwarza wyłącznie dane niezbędne do działania usługi. W zależności od funkcji mogą być przetwarzane następujące kategorie:</p>
+
+<h3>2.1. Dane rejestracyjne i profilu</h3>
 <ul>
-    <li>Telegram ID (identyfikator użytkownika w Telegramie)</li>
-    <li>Imię podane przez użytkownika</li>
-    <li>Data urodzenia podana przez użytkownika</li>
-    <li>Strefa czasowa (wybrana ręcznie lub wyliczona z lokalizacji)</li>
-    <li>Godzina wysyłki dziennego raportu</li>
-    <li>Statusy subskrypcji raportów (dzienny/miesięczny/rocznicowy)</li>
-    <li>Status aktywności użytkownika (np. zablokowanie bota w Telegram)</li>
-    <li>Techniczne znaczniki stanu wysyłek (idempotencja raportów: klucze dnia/miesiąca/roku)</li>
-    <li>Data utworzenia rekordu</li>
+    <li><strong>Telegram ID</strong> — identyfikator użytkownika w Telegramie (używany jako główny identyfikator konta w Bocie)</li>
+    <li><strong>Imię</strong> — podane przez użytkownika podczas rejestracji (nie jest to automatycznie pobierany nick Telegram)</li>
+    <li><strong>Data urodzenia</strong> — podana przez użytkownika w formacie DD.MM.RRRR</li>
+    <li><strong>Strefa czasowa</strong> — wybrana ręcznie, z listy lub wyliczona na podstawie udostępnionej lokalizacji</li>
+    <li><strong>Status sposobu ustawienia strefy czasowej</strong> — czy użytkownik wybrał ręcznie, udostępnił lokalizację, czy pozostawił domyślną</li>
+    <li><strong>Godzina codziennej wysyłki</strong> — wybrana przez użytkownika</li>
+    <li><strong>Data utworzenia rekordu</strong> użytkownika</li>
 </ul>
 
-<p><strong>Dane, których bot nie przechowuje:</strong></p>
+<h3>2.2. Subskrypcje i powiadomienia</h3>
 <ul>
-    <li>hasła, dane finansowe, dane dokumentów tożsamości</li>
-    <li>dokładne współrzędne GPS (lokalizacja służy tylko do wyznaczenia strefy czasowej)</li>
-    <li>treści prywatnych rozmów użytkownika poza interakcją z botem</li>
+    <li>Statusy subskrypcji raportów: <strong>dzienny, miesięczny, rocznicowy (urodzinowy)</strong></li>
+    <li>Statusy zgody na raporty (tak / nie / oczekuje)</li>
+    <li>Status subskrypcji <strong>codziennej porady finansowej</strong> (nieaktywna / zapytanie / włączona / wyłączona)</li>
+    <li>Techniczne znaczniki stanu wysyłek (klucze dnia / miesiąca / roku) — zapobiegają duplikatom wiadomości</li>
+    <li>Data odrzucenia propozycji raportów (jeśli użytkownik dwukrotnie odmówił miesięcznego i dziennego raportu)</li>
+</ul>
+<p>
+    Użytkownik może włączać i wyłączać subskrypcje w sekcji <strong>«🔔 Мои подписки»</strong>
+    (w interfejsie Bota) w ustawieniach. Zmiana dotyczy co do zasady przyszłych wysyłek.
+</p>
+
+<h3>2.3. Zgodność / Kompatybilność (dane partnera)</h3>
+<ul>
+    <li><strong>Data urodzenia partnera</strong> — wprowadzana dobrowolnie przez użytkownika</li>
+    <li><strong>Historia udanych sprawdzeń:</strong> data i godzina sprawdzenia, data urodzenia partnera, numeryczny wynik obliczenia (arkan)</li>
+    <li><strong>Wskaźniki korzystania z funkcji:</strong> fakt pierwszego uruchomienia, fakt anulowania, liczba udanych sprawdzeń, liczba unikalnych dat partnerów</li>
+    <li><strong>Zagregowana statystyka częstotliwości arkanów</strong> — bez identyfikacji użytkowników w raportach publicznych</li>
+</ul>
+<p>Aby skorzystać ze sprawdzenia zgodności, użytkownik <strong>samodzielnie</strong> wprowadza datę urodzenia innej osoby.</p>
+<ul>
+    <li>Bot <strong>nie zbiera</strong> imienia partnera, Telegram ID partnera ani <strong>nie informuje</strong> partnera o sprawdzeniu.</li>
+    <li>Użytkownik potwierdza, że <strong>ma prawo</strong> przekazać tę datę w celu wykonania obliczenia.</li>
+    <li>Nie należy wprowadzać dat urodzenia <strong>osób małoletnich</strong> bez podstawy prawnej (np. zgody rodzica lub opiekuna prawnego).</li>
+    <li>Dane partnera służą wyłącznie obliczeniu zgodności, egzekwowaniu limitu (<strong>maks. 3 udane sprawdzenia w ciągu 30 dni</strong>) oraz przechowywaniu historii sprawdzeń użytkownika.</li>
+</ul>
+
+<h3>2.4. Kanał pieniężny i porady finansowe</h3>
+<ul>
+    <li><strong>Wskaźniki korzystania z Kanału pieniężnego:</strong> fakt otwarcia, rozpoczęcia, ukończenia, obejrzenia bloku finansowego</li>
+    <li><strong>Status subskrypcji codziennej porady finansowej</strong> (patrz § 2.2)</li>
+    <li>Techniczny znacznik dnia ostatniej wysłanej porady finansowej (zapobieganie duplikatom)</li>
+</ul>
+<p>
+    Obliczenia w Kanale pieniężnym opierają się na <strong>dacie urodzenia użytkownika</strong>.
+    Bot <strong>nie przechowuje</strong> danych o dochodach, kontach bankowych, transakcjach
+    ani innych informacji finansowych użytkownika.
+</p>
+
+<h3>2.5. Talenty</h3>
+<ul>
+    <li><strong>Wskaźnik «otrzymano wynik talentów»</strong> — informacja, czy użytkownik przynajmniej raz uzyskał wynik funkcji «🌟 Moje talenty»</li>
+</ul>
+<p>
+    Obliczenie talentów opiera się na dacie urodzenia użytkownika. Bot <strong>nie zapisuje
+    trwale</strong> numerycznego wyniku obliczenia — wyświetlany jest jedynie opis tekstowy.
+</p>
+
+<h3>2.6. Aktywność i dane techniczne</h3>
+<ul>
+    <li><strong>Data ostatniej aktywności</strong> w Bocie (aktualizowana przy interakcji)</li>
+    <li><strong>Status aktywności</strong> konta w Bocie</li>
+    <li><strong>Data zablokowania Bota</strong> przez użytkownika w Telegramie (jeśli dotyczy)</li>
+    <li><strong>Data ponownego odblokowania</strong> i <strong>liczba odblokowań</strong></li>
+    <li><strong>Historia zdarzeń odblokowania</strong> (data każdego zdarzenia)</li>
+    <li><strong>Logi techniczne serwera</strong> — identyfikatory, komunikaty o błędach, znaczniki czasu (przez okres niezbędny do bezpieczeństwa i diagnostyki)</li>
+    <li><strong>Wewnętrzna, zagregowana statystyka</strong> użytkowania serwisu (rejestracje, aktywność, subskrypcje, funkcje) — bez identyfikacji użytkowników w raportach publicznych</li>
+    <li><strong>Komunikaty serwisowe administratora</strong> — Bot może wysyłać wiadomości od operatora do aktywnych użytkowników (funkcja administracyjna <code>/broadcast</code>). Nie jest to reklama podmiotów trzecich</li>
+</ul>
+<p>
+    <strong>Zablokowanie Bota w Telegramie nie usuwa danych.</strong>
+    W takim przypadku konto jest oznaczane jako nieaktywne i wysyłki są wstrzymywane,
+    ale profil pozostaje w bazie. Usunięcie danych następuje na wniosek e-mailowy
+    (w Bocie nie ma komendy usunięcia konta).
+</p>
+
+<h3>2.7. Czego bot nie przechowuje</h3>
+<ul>
+    <li>nicka / nazwy użytkownika Telegram (username)</li>
+    <li>haseł, danych płatniczych, danych dokumentów tożsamości</li>
+    <li>dokładnych współrzędnych GPS — lokalizacja jest przetwarzana tylko chwilowo w celu wyznaczenia strefy czasowej i nie jest zapisywana</li>
+    <li>imienia partnera, Telegram ID partnera</li>
+    <li>treści prywatnych rozmów użytkownika poza bezpośrednią interakcją z Botem</li>
+    <li>informacji o dochodach, kontach bankowych i transakcjach</li>
+    <li>trwałego numerycznego wyniku obliczenia talentów</li>
+    <li>plików cookie w samym Telegramie (Bot nie ustawia plików cookie po stronie użytkownika)</li>
 </ul>
 
 <h3>3. Cele i podstawa prawna przetwarzania</h3>
 <ul>
-    <li>świadczenie usługi bota i generowanie raportów numerologicznych (art. 6 ust. 1 lit. b GDPR)</li>
-    <li>obsługa harmonogramu i wysyłek raportów (art. 6 ust. 1 lit. b GDPR)</li>
-    <li>obsługa zgody użytkownika przy rozpoczęciu korzystania z bota (art. 6 ust. 1 lit. a GDPR)</li>
-    <li>zapewnienie bezpieczeństwa i stabilności działania (logi techniczne, obsługa błędów) (art. 6 ust. 1 lit. f GDPR)</li>
+    <li>rejestracja i świadczenie usługi Bota (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>generowanie raportów numerologicznych i wysyłka według harmonogramu (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>zarządzanie subskrypcjami powiadomień (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>obliczanie zgodności na podstawie dat urodzenia (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>ograniczenie darmowego użytkowania zgodności: maks. 3 udane sprawdzenia w 30 dni (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>świadczenie funkcji Kanału pieniężnego i codziennych porad finansowych (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>świadczenie funkcji «Moje talenty» (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>uzyskanie zgody użytkownika przy rozpoczęciu korzystania z Bota (art. 6 ust. 1 lit. a GDPR)</li>
+    <li>zapewnienie bezpieczeństwa, stabilności i diagnostyki błędów (art. 6 ust. 1 lit. f GDPR)</li>
+    <li>wewnętrzna, zagregowana statystyka użytkowania w celu administrowania i ulepszania usługi (art. 6 ust. 1 lit. f GDPR)</li>
+    <li>monitorowanie aktywności i statusu blokady w celu prawidłowego działania wysyłek (art. 6 ust. 1 lit. f GDPR)</li>
+    <li>wysyłka komunikatów serwisowych administratora do użytkowników Bota (art. 6 ust. 1 lit. f GDPR)</li>
 </ul>
-<p>Dane nie są sprzedawane i nie są wykorzystywane do marketingu podmiotów trzecich.</p>
+<p>Dane <strong>nie są sprzedawane</strong> i <strong>nie są wykorzystywane do marketingu</strong> podmiotów trzecich.</p>
+<p>
+    <strong>Źródłem danych</strong> jest użytkownik (imię, data urodzenia, strefa czasowa, ustawienia, data urodzenia partnera)
+    oraz <strong>Telegram</strong> (identyfikator, ewentualnie lokalizacja, status zablokowania Bota).
+</p>
+<p>
+    Podanie <strong>Telegram ID</strong> (automatycznie), <strong>imienia</strong> i <strong>daty urodzenia</strong>
+    jest niezbędne do świadczenia usługi. Bez tych danych rejestracja i spersonalizowane obliczenia nie są możliwe.
+    Udostępnienie lokalizacji jest dobrowolne.
+</p>
+<p>
+    <strong>Prawnie uzasadniony interes</strong> administratora (art. 6 ust. 1 lit. f GDPR) obejmuje:
+    bezpieczeństwo i stabilność Bota, diagnostykę błędów, zagregowaną statystykę, prawidłowe działanie wysyłek
+    (w tym status blokady) oraz komunikaty serwisowe. Użytkownik może wnieść sprzeciw (art. 21 GDPR),
+    w tym wobec komunikatów serwisowych, kontaktując się mailowo.
+</p>
 
-<h3>4. Odbiorcy danych i transfer poza EOG</h3>
-<p>Dane mogą być przetwarzane przez:</p>
+<h3>4. Odbiorcy danych i transfer transgraniczny</h3>
+<p>Dane mogą być przetwarzane przez następujących odbiorców / podmioty przetwarzające:</p>
 <ul>
-    <li>Telegram (operator platformy komunikacyjnej)</li>
-    <li>dostawcę hostingu aplikacji</li>
-    <li>dostawcę bazy danych</li>
+    <li><strong>Telegram</strong> — operator platformy komunikacyjnej (przesyłanie wiadomości)</li>
+    <li><strong>Supabase</strong> — dostawca bazy danych PostgreSQL</li>
+    <li><strong>Railway</strong> (lub równoważny dostawca) — hosting aplikacji serwerowej Bota</li>
+    <li><strong>Administrator (operator)</strong> — dostęp do danych użytkowników i zagregowanych statystyk przez zabezpieczony panel administracyjny; dostęp jest ograniczony</li>
 </ul>
 <p>
-    W przypadku transferu danych poza EOG stosowane są mechanizmy zgodne z GDPR
+    Dane mogą być przetwarzane <strong>poza krajem zamieszkania użytkownika</strong>, w tym w UE
+    oraz w krajach, w których działają dostawcy infrastruktury (w tym poza EOG).
+    W przypadku transferu poza EOG stosowane są mechanizmy zgodne z GDPR
     (np. standardowe klauzule umowne, jeśli wymagane).
+    Niniejsza strona polityki może być publikowana u dostawcy stron statycznych
+    (np. <strong>GitHub Pages</strong>); przy jej odwiedzeniu dostawca może przetwarzać dane techniczne
+    połączenia (np. adres IP) zgodnie z własną polityką.
 </p>
 
 <h3>5. Okres przechowywania danych</h3>
 <ul>
-    <li>dane konta użytkownika: do usunięcia przez użytkownika lub zakończenia usługi</li>
-    <li>dane harmonogramu i statusów raportów: do momentu usunięcia konta lub dezaktywacji funkcji</li>
-    <li>logi techniczne: przez okres niezbędny do utrzymania bezpieczeństwa i diagnozy błędów</li>
+    <li><strong>dane konta użytkownika</strong> (imię, data urodzenia, ustawienia): do usunięcia na żądanie użytkownika lub zakończenia usługi</li>
+    <li><strong>subskrypcje i statusy raportów:</strong> do usunięcia konta lub dezaktywacji funkcji</li>
+    <li><strong>dane sprawdzeń zgodności</strong> (data partnera, data sprawdzenia, wynik): do usunięcia na żądanie lub zakończenia usługi; do limitu brane są sprawdzenia z <strong>ostatnich 30 dni</strong></li>
+    <li><strong>wskaźniki Kanału pieniężnego, talentów i porad finansowych:</strong> do usunięcia konta lub zakończenia usługi</li>
+    <li><strong>dane aktywności i zdarzeń odblokowania:</strong> do usunięcia konta lub zakończenia usługi; zablokowanie Bota w Telegramie <strong>nie</strong> jest równoznaczne z usunięciem danych</li>
+    <li><strong>logi techniczne:</strong> przez okres niezbędny do bezpieczeństwa i diagnozy błędów (zwykle do kilku miesięcy, chyba że dłuższy okres jest wymagany przepisami)</li>
+    <li><strong>zagregowana statystyka</strong> (bez identyfikacji użytkownika) może być przechowywana dłużej w formie zanonimizowanej</li>
 </ul>
 
 <h3>6. Prawa użytkownika</h3>
 <p>Użytkownik ma prawo do:</p>
 <ul>
     <li>dostępu do danych (art. 15 GDPR)</li>
-    <li>sprostowania danych (art. 16 GDPR)</li>
+    <li>sprostowania danych (art. 16 GDPR) — z zastrzeżeniem, że data urodzenia po rejestracji nie podlega zmianie w Bocie; w takim przypadku skontaktuj się z administratorem</li>
     <li>usunięcia danych (art. 17 GDPR)</li>
     <li>ograniczenia przetwarzania (art. 18 GDPR)</li>
     <li>przenoszenia danych (art. 20 GDPR)</li>
-    <li>wniesienia sprzeciwu (art. 21 GDPR)</li>
+    <li>wniesienia sprzeciwu (art. 21 GDPR) — w zakresie przetwarzania opartego na prawnie uzasadnionym interesie</li>
     <li>cofnięcia zgody w dowolnym momencie (bez wpływu na zgodność wcześniejszego przetwarzania)</li>
+    <li>wyłączenia subskrypcji powiadomień w dowolnym momencie w sekcji «🔔 Мои подписки»</li>
 </ul>
 <p>
     Aby skorzystać z praw, skontaktuj się mailowo:
-    <strong>julia.malko.tataritskaya@gmail.com</strong>.
+    <a href="mailto:julia.malko.tataritskaya@gmail.com">julia.malko.tataritskaya@gmail.com</a>.
+    W wiadomości podaj swój Telegram ID, jeśli to możliwe — ułatwi to identyfikację konta.
+    Wnioski rozpatrywane są bez zbędnej zwłoki, nie później niż w ciągu <strong>30 dni</strong>
+    (art. 12 ust. 3 GDPR), z możliwością przedłużenia w przypadkach przewidzianych przepisami.
 </p>
 <p>
-    Użytkownik ma również prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (PUODO).
+    Użytkownik ma prawo złożyć skargę do
+    <strong>Prezesa Urzędu Ochrony Danych Osobowych (PUODO)</strong> —
+    organu nadzorczego administratora (<a href="https://uodo.gov.pl" target="_blank" rel="noopener noreferrer">uodo.gov.pl</a>).
+    Jeśli w Twoim kraju obowiązują dodatkowe przepisy o ochronie danych, możesz również
+    skontaktować się z <strong>właściwym lokalnym organem nadzorczym</strong>.
+</p>
+<p>
+    Osoba, której data urodzenia została wprowadzona przez użytkownika (partner), może skontaktować się
+    z administratorem z wnioskiem o usunięcie danych, jeśli uważa, że zostały przekazane bez podstawy prawnej.
+    Administrator <strong>nie zawiadamia indywidualnie</strong> każdej takiej osoby, ponieważ nie dysponuje
+    jej danymi kontaktowymi (brak imienia, Telegram ID i e-mail partnera). Poinformowanie każdej osoby
+    byłoby niemożliwe lub wymagałoby niewspółmiernie dużego wysiłku (art. 14 ust. 5 lit. b GDPR).
 </p>
 
-<h3>7. Zautomatyzowane podejmowanie decyzji</h3>
+<h3>7. Zautomatyzowane przetwarzanie</h3>
+<p>Bot korzysta z automatycznych reguł i algorytmów do:</p>
+<ul>
+    <li>generowania raportów numerologicznych (dziennych, miesięcznych, rocznicowych)</li>
+    <li>obliczania zgodności na podstawie dat urodzenia użytkownika i partnera</li>
+    <li>obliczania wyników Kanału pieniężnego i bloków finansowych na podstawie daty urodzenia</li>
+    <li>doboru codziennych porad finansowych</li>
+    <li>obliczania talentów na podstawie daty urodzenia</li>
+    <li>planowania i wysyłki wiadomości według ustawionej strefy czasowej i godziny</li>
+</ul>
 <p>
-    Bot korzysta z automatycznych reguł do generowania raportów i harmonogramów wysyłki.
-    Profilowanie nie wywołuje skutków prawnych ani podobnie istotnych wobec użytkownika.
+    Takie przetwarzanie <strong>nie wywołuje skutków prawnych ani podobnie istotnych</strong> wobec użytkownika
+    (art. 22 GDPR). Wyniki mają charakter <strong>informacyjno-rozrywkowy</strong>.
 </p>
 
 <h3>8. Bezpieczeństwo danych</h3>
 <ul>
     <li>dostęp do danych ograniczony do administratora i uprawnionych usług technicznych</li>
-    <li>wykorzystanie szyfrowanych połączeń i narzędzi infrastrukturalnych dostawców</li>
+    <li>panel administracyjny chroniony hasłem (HTTP Basic Authentication)</li>
+    <li>wykorzystanie szyfrowanych połączeń (HTTPS/TLS) i narzędzi infrastrukturalnych dostawców</li>
     <li>minimalizacja danych do zakresu niezbędnego dla działania usługi</li>
+    <li>brak przechowywania wrażliwych danych finansowych i dokumentów tożsamości</li>
 </ul>
 
-<h3>9. Charakter usługi</h3>
+<h3>9. Charakter usługi i wiek użytkowników</h3>
 <p>
-    Bot ma charakter informacyjno-rozrywkowy. Treści nie stanowią porady medycznej, prawnej,
-    finansowej ani psychologicznej.
+    Bot ma charakter <strong>informacyjno-rozrywkowy</strong>. Treści — w tym raporty numerologiczne,
+    wyniki zgodności, Kanał pieniężny, porady finansowe i talenty —
+    <strong>nie stanowią</strong> porady medycznej, prawnej, finansowej, inwestycyjnej,
+    psychologicznej ani relacyjnej. Nie zastępują konsultacji ze specjalistą.
+</p>
+<p>
+    Usługa jest przeznaczona dla osób, które ukończyły <strong>16 lat</strong>.
+    Osoby młodsze mogą korzystać z Bota wyłącznie za zgodą i pod nadzorem rodzica lub opiekuna prawnego.
+    Bot <strong>nie weryfikuje wieku technicznie</strong>. Korzystając z Bota, użytkownik oświadcza,
+    że spełnia wymóg wieku albo korzysta z usługi za zgodą opiekuna.
 </p>
 
 <h3>10. Zmiany polityki</h3>
 <p>
-    Administrator może aktualizować politykę. Aktualna wersja będzie publikowana pod
-    aktualnym linkiem polityki prywatności.
+    Administrator może aktualizować niniejszą politykę. Aktualna wersja będzie publikowana pod
+    bieżącym linkiem polityki prywatności. Przy istotnych zmianach (np. wprowadzeniu płatnych funkcji,
+    nowych kategorii danych lub nowych odbiorców) administrator zaktualizuje politykę i — w razie potrzeby —
+    poprosi o ponowną zgodę użytkownika.
 </p>
 
-<h2>Русская версия</h2>
+<!-- ===================== RUSSIAN ===================== -->
+
+<h2 id="ru">Русская версия</h2>
 
 <h3>1. Оператор персональных данных</h3>
 <p>
-    Оператор: <strong>Yuliya Malko</strong><br />
-    Место деятельности: Республика Польша<br />
-    Контактный e-mail: <strong>julia.malko.tataritskaya@gmail.com</strong>
+    <strong>Оператор:</strong> Yuliya Malko<br />
+    <strong>Место деятельности:</strong> Республика Польша<br />
+    <strong>Контактный e-mail:</strong> <a href="mailto:julia.malko.tataritskaya@gmail.com">julia.malko.tataritskaya@gmail.com</a>
 </p>
 <p>
-    Обработка осуществляется в соответствии с Регламентом (ЕС) 2016/679 (GDPR).
-    Бот работает на платформе Telegram и использует инфраструктуру внешних поставщиков
-    хостинга и базы данных.
+    Бот работает на платформе <strong>Telegram</strong> и использует инфраструктуру внешних
+    поставщиков (хостинг приложения, база данных). Оператор не продаёт персональные данные
+    и не использует их для рекламы третьих лиц.
 </p>
 
 <h3>2. Какие данные обрабатываются</h3>
-<p>Бот обрабатывает следующие данные:</p>
+<p>Бот обрабатывает только данные, необходимые для работы сервиса. В зависимости от используемых функций могут обрабатываться следующие категории:</p>
+
+<h3>2.1. Регистрационные данные и профиль</h3>
 <ul>
-    <li>Telegram ID пользователя</li>
-    <li>Имя, введённое пользователем</li>
-    <li>Дата рождения, введённая пользователем</li>
-    <li>Часовой пояс (выбран вручную или рассчитан по геолокации)</li>
-    <li>Время ежедневной рассылки</li>
-    <li>Статусы подписки на отчёты (ежедневный/ежемесячный/годовой)</li>
-    <li>Статус активности пользователя (например, блокировка бота в Telegram)</li>
-    <li>Технические ключи состояний отправок (день/месяц/год) для предотвращения дублей</li>
-    <li>Дата создания записи</li>
+    <li><strong>Telegram ID</strong> — идентификатор пользователя в Telegram (основной идентификатор аккаунта в Боте)</li>
+    <li><strong>Имя</strong> — введённое пользователем при регистрации (не является автоматически полученным ником Telegram)</li>
+    <li><strong>Дата рождения</strong> — введённая пользователем в формате ДД.ММ.ГГГГ</li>
+    <li><strong>Часовой пояс</strong> — выбранный вручную, из списка или рассчитанный по переданной геолокации</li>
+    <li><strong>Статус способа установки часового пояса</strong> — выбран вручную, через геолокацию или оставлен по умолчанию</li>
+    <li><strong>Время ежедневной рассылки</strong> — выбранное пользователем</li>
+    <li><strong>Дата создания записи</strong> пользователя</li>
 </ul>
 
-<p><strong>Бот не хранит:</strong></p>
+<h3>2.2. Подписки и уведомления</h3>
 <ul>
+    <li>Статусы подписки на отчёты: <strong>ежедневный, ежемесячный, годовой (в день рождения)</strong></li>
+    <li>Статусы согласия на отчёты (да / нет / ожидает ответа)</li>
+    <li>Статус подписки на <strong>ежедневный финансовый совет</strong> (не задан / предложен / включён / отключён)</li>
+    <li>Технические ключи состояния отправок (день / месяц / год) — предотвращают дублирование сообщений</li>
+    <li>Дата отказа от предложений отчётов (если пользователь дважды отказался от месячного и дневного прогноза)</li>
+</ul>
+<p>
+    Пользователь может включать и отключать подписки в разделе <strong>«🔔 Мои подписки»</strong>
+    в настройках Бота. Изменение касается, как правило, будущих рассылок.
+</p>
+
+<h3>2.3. Совместимость (данные партнёра)</h3>
+<ul>
+    <li><strong>Дата рождения партнёра</strong> — вводится пользователем добровольно</li>
+    <li><strong>История успешных проверок:</strong> дата и время проверки, дата рождения партнёра, числовой результат расчёта (аркана)</li>
+    <li><strong>Признаки использования функции:</strong> факт первого обращения, факт отмены, количество успешных проверок, количество уникальных дат партнёров</li>
+    <li><strong>Агрегированная статистика частоты арканов</strong> — без идентификации пользователей в публичных отчётах</li>
+</ul>
+<p>Для проверки совместимости пользователь <strong>самостоятельно</strong> вводит дату рождения другого человека.</p>
+<ul>
+    <li>Бот <strong>не запрашивает</strong> имя партнёра, Telegram ID партнёра и <strong>не уведомляет</strong> партнёра о проверке.</li>
+    <li>Пользователь подтверждает, что <strong>вправе</strong> предоставить эту дату для расчёта.</li>
+    <li>Не следует вводить даты рождения <strong>несовершеннолетних</strong> без правового основания (например, согласия родителя или законного представителя).</li>
+    <li>Данные партнёра используются только для расчёта совместимости, учёта лимита (<strong>не более 3 успешных проверок за 30 дней</strong>) и хранения истории проверок пользователя.</li>
+</ul>
+
+<h3>2.4. Денежный канал и финансовые советы</h3>
+<ul>
+    <li><strong>Признаки использования Денежного канала:</strong> факт открытия, начала, завершения, просмотра финансовых блоков</li>
+    <li><strong>Статус подписки на ежедневный финансовый совет</strong> (см. § 2.2)</li>
+    <li>Технический ключ дня последней отправленной финансовой рекомендации (предотвращение дублей)</li>
+</ul>
+<p>
+    Расчёты в Денежном канале основаны на <strong>дате рождения пользователя</strong>.
+    Бот <strong>не хранит</strong> данные о доходах, банковских счетах, транзакциях
+    и другой финансовой информации пользователя.
+</p>
+
+<h3>2.5. Таланты</h3>
+<ul>
+    <li><strong>Признак «результат талантов получен»</strong> — информация о том, получал ли пользователь хотя бы раз результат функции «🌟 Мои таланты»</li>
+</ul>
+<p>
+    Расчёт талантов основан на дате рождения пользователя. Бот <strong>не сохраняет
+    постоянно</strong> числовой результат расчёта — пользователю показывается только текстовое описание.
+</p>
+
+<h3>2.6. Активность и технические данные</h3>
+<ul>
+    <li><strong>Дата последней активности</strong> в Боте (обновляется при взаимодействии)</li>
+    <li><strong>Статус активности</strong> аккаунта в Боте</li>
+    <li><strong>Дата блокировки Бота</strong> пользователем в Telegram (если применимо)</li>
+    <li><strong>Дата повторной разблокировки</strong> и <strong>количество разблокировок</strong></li>
+    <li><strong>История событий разблокировки</strong> (дата каждого события)</li>
+    <li><strong>Технические логи сервера</strong> — идентификаторы, сообщения об ошибках, метки времени (в течение срока, необходимого для безопасности и диагностики)</li>
+    <li><strong>Внутренняя агрегированная статистика</strong> использования сервиса (регистрации, активность, подписки, функции) — без идентификации пользователей в публичных отчётах</li>
+    <li><strong>Сервисные сообщения администратора</strong> — Бот может отправлять сообщения от оператора активным пользователям (административная функция <code>/broadcast</code>). Это не реклама третьих лиц</li>
+</ul>
+<p>
+    <strong>Блокировка Бота в Telegram не удаляет данные.</strong>
+    Аккаунт помечается как неактивный, рассылки останавливаются, но профиль остаётся в базе.
+    Удаление данных выполняется по запросу на e-mail (в Боте нет команды удаления аккаунта).
+</p>
+
+<h3>2.7. Чего бот не хранит</h3>
+<ul>
+    <li>ник / username пользователя в Telegram</li>
     <li>пароли, платёжные реквизиты, паспортные данные</li>
-    <li>точные GPS-координаты (локация используется только для определения таймзоны)</li>
-    <li>историю личной переписки вне взаимодействия с ботом</li>
+    <li>точные GPS-координаты — геолокация обрабатывается только мгновенно для определения часового пояса и не сохраняется</li>
+    <li>имя партнёра, Telegram ID партнёра</li>
+    <li>историю личной переписки вне прямого взаимодействия с Ботом</li>
+    <li>сведения о доходах, банковских счетах и транзакциях</li>
+    <li>постоянный числовой результат расчёта талантов</li>
+    <li>файлы cookie в самом Telegram (Бот не устанавливает cookie на стороне пользователя)</li>
 </ul>
 
 <h3>3. Цели и правовые основания обработки</h3>
 <ul>
-    <li>предоставление функциональности бота и нумерологических расчётов (ст. 6(1)(b) GDPR)</li>
-    <li>настройка и отправка запланированных сообщений (ст. 6(1)(b) GDPR)</li>
+    <li>регистрация и предоставление функциональности Бота (ст. 6(1)(b) GDPR)</li>
+    <li>формирование нумерологических отчётов и отправка по расписанию (ст. 6(1)(b) GDPR)</li>
+    <li>управление подписками на уведомления (ст. 6(1)(b) GDPR)</li>
+    <li>расчёт совместимости по датам рождения (ст. 6(1)(b) GDPR)</li>
+    <li>ограничение бесплатного использования совместимости: не более 3 успешных проверок за 30 дней (ст. 6(1)(b) GDPR)</li>
+    <li>предоставление функций Денежного канала и ежедневных финансовых советов (ст. 6(1)(b) GDPR)</li>
+    <li>предоставление функции «Мои таланты» (ст. 6(1)(b) GDPR)</li>
     <li>получение согласия пользователя при старте использования (ст. 6(1)(a) GDPR)</li>
-    <li>обеспечение безопасности и стабильности сервиса (технические логи, обработка ошибок) (ст. 6(1)(f) GDPR)</li>
+    <li>обеспечение безопасности, стабильности и диагностики сбоев (ст. 6(1)(f) GDPR)</li>
+    <li>внутренняя агрегированная статистика для администрирования и улучшения сервиса (ст. 6(1)(f) GDPR)</li>
+    <li>отслеживание активности и статуса блокировки для корректной работы рассылок (ст. 6(1)(f) GDPR)</li>
+    <li>отправка сервисных сообщений администратора пользователям Бота (ст. 6(1)(f) GDPR)</li>
 </ul>
-<p>Данные не продаются и не используются для рекламы третьих лиц.</p>
+<p>Данные <strong>не продаются</strong> и <strong>не используются для рекламы</strong> третьих лиц.</p>
+<p>
+    <strong>Источник данных</strong> — пользователь (имя, дата рождения, часовой пояс, настройки, дата рождения партнёра)
+    и <strong>Telegram</strong> (идентификатор, при необходимости геолокация, статус блокировки Бота).
+</p>
+<p>
+    Указание <strong>Telegram ID</strong> (автоматически), <strong>имени</strong> и <strong>даты рождения</strong>
+    необходимо для оказания услуги. Без этих данных регистрация и персональные расчёты невозможны.
+    Передача геолокации добровольна.
+</p>
+<p>
+    <strong>Законный интерес</strong> оператора (ст. 6(1)(f) GDPR) включает:
+    безопасность и стабильность Бота, диагностику сбоев, агрегированную статистику, корректную работу рассылок
+    (включая статус блокировки) и сервисные сообщения. Пользователь может заявить возражение (ст. 21 GDPR),
+    в том числе против сервисных сообщений, написав на e-mail.
+</p>
 
 <h3>4. Кому могут передаваться данные</h3>
-<p>Данные могут обрабатываться следующими категориями получателей:</p>
+<p>Данные могут обрабатываться следующими получателями / обработчиками:</p>
 <ul>
-    <li>Telegram (платформа обмена сообщениями)</li>
-    <li>провайдер хостинга приложения</li>
-    <li>провайдер базы данных</li>
+    <li><strong>Telegram</strong> — платформа обмена сообщениями</li>
+    <li><strong>Supabase</strong> — поставщик базы данных PostgreSQL</li>
+    <li><strong>Railway</strong> (или аналог) — хостинг серверного приложения Бота</li>
+    <li><strong>оператор (администратор)</strong> — доступ к данным пользователей и агрегированной статистике через защищённую панель администратора; доступ ограничен</li>
 </ul>
 <p>
+    Данные могут обрабатываться <strong>за пределами страны проживания пользователя</strong>, в том числе
+    в ЕС и в странах расположения инфраструктурных провайдеров (включая за пределами ЕЭЗ).
     При трансграничной передаче применяются механизмы защиты данных, соответствующие GDPR
     (в т.ч. стандартные договорные положения, если это требуется).
+    Настоящая страница политики может размещаться у поставщика статических сайтов
+    (например, <strong>GitHub Pages</strong>); при её посещении поставщик может обрабатывать технические
+    данные соединения (например, IP-адрес) согласно собственной политике.
 </p>
 
 <h3>5. Срок хранения данных</h3>
 <ul>
-    <li>данные профиля: до удаления по запросу пользователя или прекращения работы сервиса</li>
-    <li>настройки рассылок и статусы отправок: до удаления аккаунта или отключения функционала</li>
-    <li>технические логи: в течение срока, необходимого для безопасности и диагностики сбоев</li>
+    <li><strong>данные аккаунта</strong> (имя, дата рождения, настройки): до удаления по запросу пользователя или прекращения работы сервиса</li>
+    <li><strong>подписки и статусы отчётов:</strong> до удаления аккаунта или отключения функционала</li>
+    <li><strong>данные проверок совместимости</strong> (дата партнёра, дата проверки, результат): до удаления по запросу или прекращения сервиса; для лимита учитываются проверки за <strong>последние 30 дней</strong></li>
+    <li><strong>признаки Денежного канала, талантов и финансовых советов:</strong> до удаления аккаунта или прекращения сервиса</li>
+    <li><strong>данные активности и событий разблокировки:</strong> до удаления аккаунта или прекращения сервиса; блокировка Бота в Telegram <strong>не</strong> означает удаление данных</li>
+    <li><strong>технические логи:</strong> в течение срока, необходимого для безопасности и диагностики сбоев (обычно до нескольких месяцев, если иное не требуется законом)</li>
+    <li><strong>агрегированная статистика</strong> (без идентификации пользователя) может храниться дольше в обезличенном виде</li>
 </ul>
 
 <h3>6. Права пользователя</h3>
 <p>Пользователь имеет право на:</p>
 <ul>
-    <li>доступ к данным</li>
-    <li>исправление данных</li>
-    <li>удаление данных</li>
-    <li>ограничение обработки</li>
-    <li>переносимость данных</li>
-    <li>возражение против обработки</li>
+    <li>доступ к данным (ст. 15 GDPR)</li>
+    <li>исправление данных (ст. 16 GDPR) — с оговоркой, что дата рождения после регистрации не изменяется в Боте; в этом случае обратитесь к оператору</li>
+    <li>удаление данных (ст. 17 GDPR)</li>
+    <li>ограничение обработки (ст. 18 GDPR)</li>
+    <li>переносимость данных (ст. 20 GDPR)</li>
+    <li>возражение против обработки (ст. 21 GDPR) — в части обработки на основании законного интереса</li>
     <li>отзыв согласия в любой момент (без влияния на законность обработки до отзыва)</li>
+    <li>отключение подписок на уведомления в любой момент в разделе «🔔 Мои подписки»</li>
 </ul>
 <p>
-    Для реализации прав: <strong>julia.malko.tataritskaya@gmail.com</strong>.
+    Для реализации прав:
+    <a href="mailto:julia.malko.tataritskaya@gmail.com">julia.malko.tataritskaya@gmail.com</a>.
+    Укажите свой Telegram ID, если возможно — это упростит идентификацию аккаунта.
+    Запросы рассматриваются без лишней задержки, не позднее <strong>30 дней</strong>
+    (ст. 12(3) GDPR), с возможностью продления в случаях, предусмотренных регламентом.
 </p>
 <p>
-    Пользователь также вправе подать жалобу в надзорный орган Польши (PUODO).
+    Пользователь вправе подать жалобу
+    <strong>Председателю Управления по охране персональных данных Польши (PUODO)</strong> —
+    надзорному органу оператора (<a href="https://uodo.gov.pl" target="_blank" rel="noopener noreferrer">uodo.gov.pl</a>).
+    Если в вашей стране применяются дополнительные нормы о защите данных, вы также можете
+    обратиться в <strong>местный надзорный орган</strong>.
+</p>
+<p>
+    Лицо, чья дата рождения была введена пользователем (партнёр), может обратиться к оператору
+    с запросом об удалении данных, если считает, что они были переданы без правовых оснований.
+    Оператор <strong>не уведомляет индивидуально</strong> каждое такое лицо, потому что не располагает
+    его контактами (нет имени, Telegram ID и e-mail партнёра). Уведомить каждого было бы невозможно
+    или потребовало бы несоразмерных усилий (ст. 14(5)(b) GDPR).
 </p>
 
 <h3>7. Автоматизированная обработка</h3>
+<p>Бот использует автоматические правила и алгоритмы для:</p>
+<ul>
+    <li>формирования нумерологических отчётов (ежедневных, ежемесячных, годовых)</li>
+    <li>расчёта совместимости на основе дат рождения пользователя и партнёра</li>
+    <li>расчёта результатов Денежного канала и финансовых блоков на основе даты рождения</li>
+    <li>подбора ежедневных финансовых советов</li>
+    <li>расчёта талантов на основе даты рождения</li>
+    <li>планирования и отправки сообщений по установленному часовому поясу и времени</li>
+</ul>
 <p>
-    Бот использует автоматические правила для формирования отчётов и расписаний отправки.
-    Такая обработка не влечёт юридически значимых последствий для пользователя.
+    Такая обработка <strong>не влечёт юридически значимых последствий</strong> для пользователя
+    (ст. 22 GDPR). Результаты носят <strong>информационно-развлекательный</strong> характер.
 </p>
 
 <h3>8. Безопасность</h3>
 <ul>
     <li>доступ к данным ограничен оператором и технически необходимыми сервисами</li>
-    <li>используются защищённые каналы и инфраструктурные механизмы поставщиков</li>
+    <li>панель администратора защищена паролем (HTTP Basic Authentication)</li>
+    <li>используются защищённые каналы (HTTPS/TLS) и инфраструктурные механизмы поставщиков</li>
     <li>применяется принцип минимизации данных</li>
+    <li>не хранятся чувствительные финансовые данные и документы, удостоверяющие личность</li>
 </ul>
 
-<h3>9. Характер сервиса</h3>
+<h3>9. Характер сервиса и возраст пользователей</h3>
 <p>
-    Бот носит информационно-развлекательный характер и не является медицинской, юридической,
-    финансовой или психологической консультацией.
+    Бот носит <strong>информационно-развлекательный</strong> характер. Содержание — включая
+    нумерологические отчёты, результаты совместимости, Денежный канал, финансовые советы и таланты —
+    <strong>не является</strong> медицинской, юридической, финансовой, инвестиционной
+    или психологической консультацией и не является консультацией по вопросам отношений.
+    Не заменяет консультацию специалиста.
+</p>
+<p>
+    Сервис предназначен для лиц, достигших <strong>16 лет</strong>.
+    Более молодые пользователи могут пользоваться Ботом только с согласия и под контролем
+    родителя или законного представителя.
+    Бот <strong>не проверяет возраст технически</strong>. Пользуясь Ботом, пользователь подтверждает,
+    что соответствует возрастному требованию либо пользуется услугой с согласия представителя.
 </p>
 
 <h3>10. Изменения политики</h3>
 <p>
-    Оператор может обновлять политику. Актуальная версия публикуется по текущей ссылке политики.
+    Оператор может обновлять политику. Актуальная версия публикуется по текущей ссылке.
+    При существенных изменениях (например, добавлении платных функций, новых категорий данных
+    или новых получателей) оператор обновит политику и при необходимости запросит повторное согласие пользователя.
 </p>
 
 </body>
