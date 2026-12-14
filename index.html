@@ -108,8 +108,8 @@
       If you skip setting a time zone during registration, the Bot uses the default <code>Europe/Warsaw</code></li>
     <li><strong>How the time zone was set</strong> — shared location / selected / pending</li>
     <li><strong>Preferred daily delivery time</strong></li>
-    <li><strong>Interface language</strong> — stored as <code>ru</code> or <code>en</code>. It may initially be derived from Telegram’s language setting; you can later change it in Settings → Language</li>
-    <li><strong>Language manual flag</strong> — whether you chose the language manually (so the Bot knows whether to keep following Telegram’s language or your saved choice)</li>
+    <li><strong>Interface language</strong> — stored as <code>ru</code> or <code>en</code>. It is set once from Telegram’s language at registration (first onboarding); after that it stays fixed unless you change it in Settings → Language. The Bot does not keep re-syncing UI language from Telegram on later messages</li>
+    <li><strong>Language manual flag</strong> — whether you later chose the language in Settings → Language (<code>true</code>) or it still reflects the language saved at registration (<code>false</code>). This is an internal marker; it does not mean the Bot continues to follow Telegram’s language after registration</li>
     <li><strong>Account creation timestamp</strong></li>
     <li><strong>Privacy Policy acknowledgment time</strong> — when you tapped Agree during onboarding (see Section 4)</li>
   </ul>
@@ -143,8 +143,8 @@
     <li>By entering a partner birth date, you represent that you have a lawful basis to use that date
       for this calculation (for example, the person agreed, or another lawful ground applies under the law that covers you).</li>
     <li>There is no separate checkbox in the Bot for this; submitting the date is the confirmation step.</li>
-    <li>Do not enter birth dates of minors without a lawful basis (for example, parental/guardian consent where required).
-      The Bot rejects partner dates that indicate an age under 18.</li>
+    <li>Do not enter a partner birth date for anyone under 18. The Bot rejects partner dates that indicate an age under 18
+      and does not complete the check. Entering a false date to bypass this rule is prohibited.</li>
     <li>Partner birth dates are used only to calculate compatibility, enforce the free-use limit
       (<strong>max. 3 successful checks in 30 days</strong>), and keep your check history.</li>
   </ul>
@@ -428,13 +428,22 @@
 
   <h3>14. Children and minimum age</h3>
   <p>
-    The Bot is intended for users aged <strong>16 or older</strong>. Younger users may use it only with the
-    consent and supervision of a parent or legal guardian where that is lawful.
-    The Bot does <strong>not</strong> technically verify age. By using the Bot, you represent that you meet
-    the age requirement or use it with guardian consent.
+    The Bot is for users aged <strong>16 or older</strong>. Registration requires a birth date.
+    If the date you enter indicates an age under 16, the Bot <strong>refuses registration</strong> and does
+    <strong>not</strong> create an account. There is <strong>no</strong> in-Bot registration path for users under 16
+    (including with parent or guardian consent).
   </p>
   <p>
-    For Compatibility, the Bot rejects partner birth dates that indicate an age under 18.
+    For Compatibility, if a partner birth date indicates an age under <strong>18</strong>, the Bot
+    <strong>rejects</strong> that date and does not run the check.
+  </p>
+  <p>
+    These rules are enforced automatically from the <strong>calendar age implied by the birth date you type</strong>
+    (day / month / year). The Bot does <strong>not</strong> verify identity documents, does <strong>not</strong>
+    perform KYC, and cannot know whether a typed date is true. By entering a birth date (your own or a partner’s),
+    you represent that it is accurate and that you are allowed to use it. Entering a false date to bypass the
+    minimum age is prohibited. If you believe an under-age account was created somehow, email us
+    (Section 17) so we can delete the relevant data.
   </p>
 
   <h3>15. Nature of the service</h3>
@@ -499,8 +508,8 @@
       Jeśli pominiesz ustawienie strefy przy rejestracji, Bot używa domyślnej <code>Europe/Warsaw</code></li>
     <li><strong>Status sposobu ustawienia strefy czasowej</strong> — udostępniona lokalizacja / wybrana / oczekuje</li>
     <li><strong>Godzina codziennej wysyłki</strong></li>
-    <li><strong>Język interfejsu</strong> — zapisany jako <code>ru</code> lub <code>en</code>; początkowo może wynikać z ustawienia języka w Telegramie; później można go zmienić w Ustawieniach → Język</li>
-    <li><strong>Znacznik ręcznego wyboru języka</strong> — czy język został wybrany ręcznie (aby Bot wiedział, czy nadal podążać za językiem Telegrama, czy za zapisanym wyborem)</li>
+    <li><strong>Język interfejsu</strong> — zapisany jako <code>ru</code> lub <code>en</code>. Ustawiany raz na podstawie języka Telegrama przy rejestracji (pierwszy onboarding); potem pozostaje stały, dopóki nie zmienisz go w Ustawieniach → Język. Bot nie synchronizuje ponownie języka interfejsu z Telegramem przy kolejnych wiadomościach</li>
+    <li><strong>Znacznik ręcznego wyboru języka</strong> — czy później wybrano język w Ustawieniach → Język (<code>true</code>), czy nadal obowiązuje język zapisany przy rejestracji (<code>false</code>). To wewnętrzny znacznik; nie oznacza, że Bot nadal podąża za językiem Telegrama po rejestracji</li>
     <li><strong>Data utworzenia rekordu</strong> użytkownika</li>
     <li><strong>Czas potwierdzenia Polityki prywatności</strong> — kiedy kliknięto Zgadzam się przy onboarding (patrz § 4)</li>
   </ul>
@@ -533,8 +542,8 @@
     <li>Wprowadzając datę urodzenia partnera, oświadczasz, że masz podstawę prawną, by użyć tej daty do obliczenia
       (np. zgoda osoby albo inna podstawa wynikająca z prawa, które Cię dotyczy).</li>
     <li>W Bocie nie ma osobnego checkboxa; wysłanie daty jest krokiem potwierdzenia.</li>
-    <li>Nie należy wprowadzać dat urodzenia <strong>osób małoletnich</strong> bez podstawy prawnej.
-      Bot odrzuca daty partnera wskazujące wiek poniżej 18 lat.</li>
+    <li>Nie należy wprowadzać daty urodzenia partnera poniżej 18 lat. Bot odrzuca takie daty
+      i nie kończy sprawdzenia. Wprowadzanie fałszywej daty w celu obejścia tej reguły jest zabronione.</li>
     <li>Daty urodzenia partnera służą wyłącznie obliczeniu zgodności, egzekwowaniu limitu
       (<strong>maks. 3 udane sprawdzenia w ciągu 30 dni</strong>) oraz przechowywaniu historii sprawdzeń użytkownika.</li>
   </ul>
@@ -808,11 +817,23 @@
     finansowej, inwestycyjnej, psychologicznej ani relacyjnej.
   </p>
   <p>
-    Usługa jest przeznaczona dla osób, które ukończyły <strong>16 lat</strong>.
-    Osoby młodsze mogą korzystać z Bota wyłącznie za zgodą i pod nadzorem rodzica lub opiekuna prawnego,
-    o ile jest to zgodne z prawem. Bot <strong>nie weryfikuje wieku technicznie</strong>.
+    Usługa jest przeznaczona dla osób, które ukończyły <strong>16 lat</strong>. Rejestracja wymaga daty urodzenia.
+    Jeśli podana data wskazuje wiek poniżej 16 lat, Bot <strong>odmawia rejestracji</strong> i <strong>nie</strong>
+    tworzy konta. W Bocie <strong>nie ma</strong> ścieżki rejestracji dla osób poniżej 16 lat
+    (także za zgodą rodzica lub opiekuna).
   </p>
-  <p>W funkcji zgodności Bot odrzuca daty urodzenia partnera wskazujące wiek poniżej 18 lat.</p>
+  <p>
+    W funkcji zgodności, jeśli data urodzenia partnera wskazuje wiek poniżej <strong>18 lat</strong>,
+    Bot <strong>odrzuca</strong> tę datę i nie wykonuje sprawdzenia.
+  </p>
+  <p>
+    Te reguły są egzekwowane automatycznie na podstawie <strong>wieku kalendarzowego wynikającego z wpisanej daty</strong>
+    (dzień / miesiąc / rok). Bot <strong>nie</strong> weryfikuje dokumentów tożsamości, <strong>nie</strong> przeprowadza KYC
+    i nie może stwierdzić, czy wpisana data jest prawdziwa. Wprowadzając datę urodzenia (własną lub partnera),
+    oświadczasz, że jest ona prawdziwa i że masz prawo jej użyć. Wprowadzanie fałszywej daty w celu obejścia
+    limitu wieku jest zabronione. Jeśli uważasz, że konto osoby niepełnoletniej powstało w inny sposób,
+    napisz na e-mail (§ 16), abyśmy mogli usunąć odpowiednie dane.
+  </p>
 
   <h3>15. Zmiany polityki</h3>
   <p>
@@ -868,8 +889,8 @@
       Если пропустить установку часового пояса при регистрации, Бот использует значение по умолчанию <code>Europe/Warsaw</code></li>
     <li><strong>Статус способа установки часового пояса</strong> — через геолокацию / выбран / ожидает</li>
     <li><strong>Время ежедневной рассылки</strong></li>
-    <li><strong>Язык интерфейса</strong> — хранится как <code>ru</code> или <code>en</code>; изначально может определяться по языку Telegram; позже его можно изменить в Настройках → Язык</li>
-    <li><strong>Признак ручного выбора языка</strong> — выбран ли язык вручную (чтобы Бот знал, следовать ли дальше языку Telegram или сохранённому выбору)</li>
+    <li><strong>Язык интерфейса</strong> — хранится как <code>ru</code> или <code>en</code>. Задаётся один раз по языку Telegram при регистрации (первый онбординг); дальше остаётся фиксированным, пока вы не измените его в Настройках → Язык. Бот не пересинхронизирует язык интерфейса с Telegram при следующих сообщениях</li>
+    <li><strong>Признак ручного выбора языка</strong> — меняли ли язык позже в Настройках → Язык (<code>true</code>) или всё ещё действует язык, сохранённый при регистрации (<code>false</code>). Это внутренний маркер; он не означает, что после регистрации Бот продолжает следовать языку Telegram</li>
     <li><strong>Дата создания записи</strong> пользователя</li>
     <li><strong>Время подтверждения Политики конфиденциальности</strong> — когда нажали «Согласен» при онбординге (см. § 4)</li>
   </ul>
@@ -902,8 +923,8 @@
     <li>Вводя дату рождения партнёра, вы подтверждаете, что у вас есть правовое основание использовать эту дату
       для расчёта (например, согласие человека или иное основание по применимому к вам праву).</li>
     <li>Отдельного чекбокса в Боте нет; отправка даты и есть шаг подтверждения.</li>
-    <li>Не следует вводить даты рождения <strong>несовершеннолетних</strong> без правового основания.
-      Бот отклоняет даты партнёра, указывающие возраст младше 18 лет.</li>
+    <li>Не следует вводить дату рождения партнёра младше 18 лет. Бот отклоняет такие даты
+      и не завершает проверку. Ввод ложной даты для обхода этого правила запрещён.</li>
     <li>Даты рождения партнёра используются только для расчёта совместимости, учёта лимита
       (<strong>не более 3 успешных проверок за 30 дней</strong>) и хранения истории проверок пользователя.</li>
   </ul>
@@ -1181,12 +1202,23 @@
     и не является консультацией по вопросам отношений.
   </p>
   <p>
-    Сервис предназначен для лиц, достигших <strong>16 лет</strong>.
-    Более молодые пользователи могут пользоваться Ботом только с согласия и под контролем
-    родителя или законного представителя, если это допустимо законом.
-    Бот <strong>не проверяет возраст технически</strong>.
+    Сервис предназначен для лиц, достигших <strong>16 лет</strong>. Для регистрации нужна дата рождения.
+    Если введённая дата указывает возраст младше 16 лет, Бот <strong>отказывает в регистрации</strong> и
+    <strong>не</strong> создаёт аккаунт. В Боте <strong>нет</strong> пути регистрации для лиц младше 16 лет
+    (в том числе с согласия родителя или опекуна).
   </p>
-  <p>В функции совместимости Бот отклоняет даты рождения партнёра, указывающие возраст младше 18 лет.</p>
+  <p>
+    В функции совместимости, если дата рождения партнёра указывает возраст младше <strong>18 лет</strong>,
+    Бот <strong>отклоняет</strong> эту дату и не выполняет проверку.
+  </p>
+  <p>
+    Эти правила применяются автоматически по <strong>календарному возрасту, который следует из введённой даты</strong>
+    (день / месяц / год). Бот <strong>не</strong> проверяет документы, удостоверяющие личность, <strong>не</strong>
+    проводит KYC и не может знать, верна ли введённая дата. Вводя дату рождения (свою или партнёра),
+    вы подтверждаете, что она верна и что у вас есть право её использовать. Ввод ложной даты для обхода
+    возрастного ограничения запрещён. Если вы считаете, что аккаунт несовершеннолетнего всё же появился,
+    напишите на e-mail (§ 16), чтобы мы удалили соответствующие данные.
+  </p>
 
   <h3>15. Изменения политики</h3>
   <p>
