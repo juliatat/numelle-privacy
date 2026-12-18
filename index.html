@@ -38,12 +38,13 @@
 <body>
 
   <h1>Privacy Policy of the Num.elle Telegram Bot</h1>
-  <p class="meta">Effective date: <strong>9 December 2026</strong> (09.12.2026)</p>
+  <p class="meta">Effective date: <strong>18 December 2026</strong> (18.12.2026)</p>
 
   <div class="intro">
     <p>
       This Privacy Policy explains how the Telegram bot <strong>Num.elle</strong> (the <strong>Bot</strong>)
       processes personal data. Num.elle sends personalized numerology-based insights and related features
+      (including seasonal campaign features such as the Advent Calendar, when enabled)
       using information you choose to share — primarily your birth date.
     </p>
     <p>
@@ -169,7 +170,40 @@
     talent result — you are shown a text description.
   </p>
 
-  <h3>2.6. Activity and technical data</h3>
+  <h3>2.6. Advent Calendar (seasonal campaign)</h3>
+  <p>
+    When the Advent Calendar feature is enabled, registered users may be invited to join a time-limited campaign
+    (daily messages, optional “reveal” content, and a closing message). Joining is optional.
+    Saying Yes / No to Advent is <strong>campaign participation only</strong> — it is
+    <strong>not</strong> a new acceptance of this Privacy Policy (onboarding Agree still applies).
+  </p>
+  <ul>
+    <li><strong>Campaign subscription status</strong> — active / declined / cancelled, with related timestamps
+      (for example when you joined, declined, or unsubscribed)</li>
+    <li><strong>Campaign language</strong> used for Advent messages</li>
+    <li><strong>Pseudonymous subject key</strong> — a technical HMAC derived from the campaign id and your Telegram user ID
+      (with an operator secret). It is used for unique constraints and campaign analytics so records can remain
+      linkable to a campaign subject even if the live Telegram user id link is later removed</li>
+    <li><strong>Delivery and messaging metadata</strong> — per-day send/reveal/closing status, claim tokens,
+      send attempts, error strings, retry times, and Telegram message ids needed to deliver and diagnose messages</li>
+    <li><strong>Reveal engagement</strong> — first reveal click time and click counts</li>
+    <li><strong>Stored numerology result codes</strong> — a calculation identifier and integer result value derived from
+      your existing profile birth date (and, for some days, time zone). Advent does <strong>not</strong> store a second
+      copy of your birth date or name in Advent tables</li>
+    <li><strong>Funnel / analytics events</strong> — for example invitation shown, subscription created/declined/cancelled,
+      daily/reveal/closing send success or failure, reveal button clicked (may include limited technical payload such as a claim token)</li>
+    <li><strong>Operator Advent dashboard aggregates</strong> — funnel and delivery statistics without listing individual users
+      in the API response</li>
+  </ul>
+  <p>
+    Advent personalization uses your already stored profile data (especially birth date and time zone).
+    Day texts are application content; the Bot does not permanently store the full HTML of each Advent message as a per-user archive.
+    You can leave the campaign (unsubscribe / cancel) in the Bot; that stops future Advent deliveries but does
+    <strong>not</strong> by itself erase Advent history. The module is designed to be temporary and may later be disabled
+    or removed; campaign data may then be dropped.
+  </p>
+
+  <h3>2.7. Activity and technical data</h3>
   <ul>
     <li>Last activity time in the Bot</li>
     <li>Whether the account is marked active in the Bot</li>
@@ -179,7 +213,7 @@
       (for example when you start the Bot or when scheduled messages fail). These logs are used for security
       and diagnostics and are retained only as long as needed for those purposes, subject also to our hosting
       provider’s log retention</li>
-    <li><strong>Internal aggregated statistics</strong> (registrations, activity, subscriptions, feature use)
+    <li><strong>Internal aggregated statistics</strong> (registrations, activity, subscriptions, feature use, Advent funnel/delivery metrics)
       without identifying users in public reports</li>
     <li><strong>Operator service messages</strong> — the Bot may send messages from the operator to active users
       (admin <code>/broadcast</code>). This is not third-party advertising</li>
@@ -192,7 +226,7 @@
     Deletion is currently handled on request by email (there is no in-Bot account-deletion command yet).
   </p>
 
-  <h3>2.7. What we do not store</h3>
+  <h3>2.8. What we do not store</h3>
   <ul>
     <li>Your Telegram username / @handle</li>
     <li>Passwords, payment credentials, or identity-document data</li>
@@ -201,14 +235,18 @@
     <li>Private chat history outside your direct interaction with the Bot</li>
     <li>Income, bank accounts, or transaction details</li>
     <li>A permanent numeric talents result</li>
+    <li>A second copy of your birth date or name inside Advent tables (Advent stores result codes and uses your profile birth date at calculation time)</li>
     <li>Cookies inside Telegram (the Bot does not set cookies on your device through Telegram)</li>
   </ul>
 
   <h3>3. How and when we collect data</h3>
   <ul>
-    <li><strong>From you:</strong> name, birth date, time zone choices, schedule, partner birth date, language choice, feature interactions</li>
-    <li><strong>From Telegram:</strong> Telegram user ID; Telegram language setting (used to suggest UI language); optional location if you share it; block/unblock status signals</li>
-    <li><strong>Automatically:</strong> timestamps, subscription/feature flags, technical send keys, and limited operational logs</li>
+    <li><strong>From you:</strong> name, birth date, time zone choices, schedule, partner birth date, language choice,
+      feature interactions, and Advent campaign Yes/No / unsubscribe choices when that feature is offered</li>
+    <li><strong>From Telegram:</strong> Telegram user ID; Telegram language setting (used to set UI language at registration);
+      optional location if you share it; block/unblock status signals</li>
+    <li><strong>Automatically:</strong> timestamps, subscription/feature flags, technical send keys, Advent delivery/event metadata,
+      and limited operational logs</li>
   </ul>
   <p>
     Telegram ID (automatic), display name, and birth date are required to provide personalized numerology features.
@@ -224,8 +262,9 @@
     <li>Managing notification subscriptions (Art. 6(1)(b))</li>
     <li>Compatibility calculations and free-use limits (Art. 6(1)(b))</li>
     <li>Money Channel, financial tips, and Talents features (Art. 6(1)(b))</li>
+    <li>Advent Calendar participation, personalized campaign messages, and related delivery operations (Art. 6(1)(b))</li>
     <li>Security, stability, and error diagnosis, including limited logging of Telegram IDs (Art. 6(1)(f) — legitimate interests)</li>
-    <li>Internal aggregated statistics to administer and improve the service (Art. 6(1)(f))</li>
+    <li>Internal aggregated statistics to administer and improve the service, including Advent funnel/delivery metrics (Art. 6(1)(f))</li>
     <li>Tracking activity and block status so deliveries work correctly (Art. 6(1)(f))</li>
     <li>Sending operator service messages to Bot users (Art. 6(1)(f))</li>
   </ul>
@@ -251,8 +290,8 @@
   </p>
   <p>
     <strong>How birth dates are used:</strong> your birth date (and, for Compatibility, a partner birth date you enter)
-    is used to calculate numerology/arcanum values and personalize messages. It is not used to verify identity
-    documents, run credit checks, or sell profiles to advertisers.
+    is used to calculate numerology/arcanum values and personalize messages, including Advent Calendar result codes
+    when you join that campaign. It is not used to verify identity documents, run credit checks, or sell profiles to advertisers.
   </p>
   <p>Data is <strong>not sold</strong> and is <strong>not used for third-party advertising</strong>.</p>
 
@@ -301,11 +340,14 @@
     <li><strong>Subscriptions and report statuses:</strong> until account deletion or the feature is disabled</li>
     <li><strong>Compatibility checks:</strong> until deletion or service end; the free-use limit looks at the <strong>last 30 days</strong></li>
     <li><strong>Money Channel / talents / financial-advice flags:</strong> until account deletion or service end</li>
+    <li><strong>Advent Calendar data</strong> (subscription status, deliveries, events, result codes, subject key):
+      until you request deletion, the campaign/module ends and data are dropped, or the service ends.
+      Leaving the campaign (cancel/unsubscribe) stops future Advent messages but does <strong>not</strong> by itself erase Advent history</li>
     <li><strong>Activity and unblock events:</strong> until account deletion or service end; blocking the Bot is not deletion</li>
     <li><strong>Blocked or long-inactive accounts:</strong> are <strong>not</strong> deleted automatically; they stay until a deletion request or end of service</li>
     <li><strong>Technical logs:</strong> for as long as needed for security and diagnostics (often up to several months, unless a longer period is required)</li>
     <li><strong>Aggregated statistics</strong> without user identification may be kept longer. In particular,
-      aggregated arcanum frequency totals may remain after your account is deleted because they no longer identify you</li>
+      aggregated arcanum frequency totals and Advent dashboard aggregates may remain after your account is deleted because they no longer identify you</li>
     <li><strong>Backups:</strong> infrastructure or operational backups may retain copies for a limited period after
       live deletion; we aim not to restore deleted accounts into active use</li>
   </ul>
@@ -319,9 +361,10 @@
     <li>Restrict processing</li>
     <li>Data portability</li>
     <li>Object to processing based on legitimate interests (including operator service messages)</li>
-    <li>Turn off notification subscriptions in <strong>My subscriptions</strong></li>
+    <li>Turn off notification subscriptions in <strong>My subscriptions</strong> (including Advent, when offered)</li>
     <li>Request deletion to stop processing of your Bot account (Section 10). Saying you “withdraw consent”
-      to having read this Policy does <strong>not</strong> automatically delete your data</li>
+      to having read this Policy does <strong>not</strong> automatically delete your data.
+      Leaving Advent also does <strong>not</strong> by itself delete your account or all Advent history</li>
   </ul>
   <p>
     To exercise rights, email
@@ -358,15 +401,16 @@
     <li>After verification, we prepare a copy of the personal data we hold about you in the Bot database.
       This typically includes profile fields (for example name, birth date, time zone, language settings,
       delivery time, Privacy Policy acknowledgment time), subscription and feature flags, activity-related
-      timestamps we store, and your compatibility-check history linked to your account
-      (including partner birth dates you entered and results).</li>
+      timestamps we store, your compatibility-check history linked to your account
+      (including partner birth dates you entered and results), and — if you used Advent —
+      Advent subscription status, delivery/event history, and stored result codes linked to you.</li>
     <li>We send the copy by email, usually as a structured file (for example <strong>JSON</strong> or a simple table)
       or, if more practical, as clear text in the reply. Portability requests are provided in a structured,
       commonly used machine-readable format where feasible.</li>
   </ol>
   <p>
-    Aggregated statistics that do not identify you (for example arcanum frequency totals) are not part of an
-    individual access/portability package. Data processed only by Telegram on Telegram’s side must be requested
+    Aggregated statistics that do not identify you (for example arcanum frequency totals or Advent dashboard aggregates)
+    are not part of an individual access/portability package. Data processed only by Telegram on Telegram’s side must be requested
     from Telegram under its own policy.
   </p>
 
@@ -381,7 +425,12 @@
       so we can verify that you control the account.</li>
     <li>After verification, we delete your user record from the active database. Related compatibility-check
       history and unblock-event history linked to your account are removed with it.</li>
-    <li>Aggregated statistics that no longer identify you (for example, arcanum frequency totals) may remain.</li>
+    <li>For Advent: we remove or anonymize Advent records linked to you so they are no longer tied to your live Telegram user id.
+      Technically, Advent rows are designed so that the Telegram user id field can be cleared while a
+      <strong>pseudonymous subject key</strong> and campaign delivery/event metadata may remain for campaign integrity
+      and aggregated statistics. On request we will also delete or further purge Advent rows attributable to you where feasible.
+      Leaving Advent in the Bot is <strong>not</strong> the same as account deletion.</li>
+    <li>Aggregated statistics that no longer identify you (for example, arcanum frequency totals or Advent dashboard aggregates) may remain.</li>
     <li>Copies in backups or technical logs may persist for a limited retention period, as described in Section 7.</li>
     <li>Blocking or muting the Bot is <strong>not</strong> the same as deletion.</li>
   </ol>
@@ -395,6 +444,8 @@
     <li>Calculate Money Channel and related tips from your birth date</li>
     <li>Select daily financial tips</li>
     <li>Calculate Talents descriptions from your birth date</li>
+    <li>When Advent is enabled: calculate Advent day result codes from your birth date (and sometimes time zone),
+      schedule Advent messages, and send main / reveal / closing messages</li>
     <li>Schedule and send messages according to your time zone and delivery time</li>
   </ul>
   <p>
@@ -449,7 +500,7 @@
   <h3>15. Nature of the service</h3>
   <p>
     Num.elle is <strong>informational and entertainment-oriented</strong>. Content — including numerology
-    reports, compatibility results, Money Channel text, financial tips, and talents descriptions —
+    reports, compatibility results, Money Channel text, financial tips, talents descriptions, and Advent Calendar texts —
     is <strong>not</strong> medical, legal, financial, investment, psychological, or relationship advice
     and does not replace a qualified professional.
   </p>
@@ -568,7 +619,35 @@
     numerycznego wyniku — wyświetlany jest opis tekstowy.
   </p>
 
-  <h3>2.6. Aktywność i dane techniczne</h3>
+  <h3>2.6. Kalendarz adwentowy (kampania sezonowa)</h3>
+  <p>
+    Gdy funkcja Kalendarza adwentowego jest włączona, zarejestrowani użytkownicy mogą zostać zaproszeni do
+    ograniczonej czasowo kampanii (codzienne wiadomości, opcjonalna treść „reveal” oraz wiadomość zamykająca).
+    Udział jest dobrowolny. Tak / Nie w Advent to <strong>wyłącznie udział w kampanii</strong> —
+    <strong>nie</strong> jest ponownym przyjęciem niniejszej Polityki (nadal obowiązuje Zgadzam się z onboardingu).
+  </p>
+  <ul>
+    <li><strong>Status subskrypcji kampanii</strong> — aktywna / odrzucona / anulowana oraz powiązane znaczniki czasu</li>
+    <li><strong>Język kampanii</strong> używany w wiadomościach Advent</li>
+    <li><strong>Pseudonimowy klucz podmiotu (subject key)</strong> — techniczny HMAC z id kampanii i Telegram ID
+      (z sekretem operatora); służy unikalności i analityce kampanii, także gdy powiązanie z żywym Telegram ID zostanie później usunięte</li>
+    <li><strong>Metadane dostawy i wysyłek</strong> — statusy main/reveal/closing, tokeny claim, próby, błędy, retry, id wiadomości Telegram</li>
+    <li><strong>Zaangażowanie reveal</strong> — czas pierwszego kliknięcia i liczba kliknięć</li>
+    <li><strong>Zapisane kody wyników numerologicznych</strong> — identyfikator obliczenia i wartość całkowita wyliczone
+      z daty urodzenia w profilu (a dla niektórych dni także ze strefy czasowej). Advent <strong>nie</strong> przechowuje
+      drugiej kopii daty urodzenia ani imienia w tabelach Advent</li>
+    <li><strong>Zdarzenia lejka / analityki</strong> — m.in. pokazanie zaproszenia, utworzenie/odrzucenie/anulowanie subskrypcji,
+      sukces/błąd wysyłek, kliknięcie reveal (może zawierać ograniczony payload techniczny, np. claim token)</li>
+    <li><strong>Zagregowane statystyki panelu Advent</strong> — lejek i dostawy bez listowania poszczególnych użytkowników w odpowiedzi API</li>
+  </ul>
+  <p>
+    Personalizacja Advent korzysta z już zapisanych danych profilu (zwłaszcza data urodzenia i strefa czasowa).
+    Teksty dni to treść aplikacji; Bot nie archiwizuje trwale pełnego HTML każdej wiadomości Advent per użytkownik.
+    Można opuścić kampanię w Bocie; to wstrzymuje przyszłe wysyłki Advent, ale <strong>nie</strong> kasuje samoistnie historii Advent.
+    Moduł jest tymczasowy i może zostać wyłączony lub usunięty — wtedy dane kampanii mogą zostać skasowane.
+  </p>
+
+  <h3>2.7. Aktywność i dane techniczne</h3>
   <ul>
     <li>Data ostatniej aktywności w Bocie</li>
     <li>Status aktywności konta w Bocie</li>
@@ -577,7 +656,7 @@
     <li><strong>Logi techniczne serwera</strong> — mogą zawierać Telegram ID, komunikaty o błędach i znaczniki czasu
       (np. przy starcie Bota lub błędach wysyłki). Służą bezpieczeństwu i diagnostyce; są przechowywane przez okres
       niezbędny do tych celów, z uwzględnieniem retencji logów u dostawcy hostingu</li>
-    <li><strong>Wewnętrzna, zagregowana statystyka</strong> użytkowania serwisu</li>
+    <li><strong>Wewnętrzna, zagregowana statystyka</strong> użytkowania serwisu (w tym metryki Advent)</li>
     <li><strong>Komunikaty serwisowe administratora</strong> (<code>/broadcast</code>) — nie są reklamą podmiotów trzecich</li>
   </ul>
   <p>
@@ -588,7 +667,7 @@
     Usunięcie danych następuje obecnie wyłącznie na wniosek e-mailowy (w Bocie nie ma komendy usunięcia konta).
   </p>
 
-  <h3>2.7. Czego bot nie przechowuje</h3>
+  <h3>2.8. Czego bot nie przechowuje</h3>
   <ul>
     <li>nicka / nazwy użytkownika Telegram (username)</li>
     <li>haseł, danych płatniczych, danych dokumentów tożsamości</li>
@@ -597,14 +676,16 @@
     <li>treści prywatnych rozmów poza bezpośrednią interakcją z Botem</li>
     <li>informacji o dochodach, kontach bankowych i transakcjach</li>
     <li>trwałego numerycznego wyniku obliczenia talentów</li>
+    <li>drugiej kopii daty urodzenia lub imienia w tabelach Advent (Advent zapisuje kody wyników i korzysta z daty w profilu)</li>
     <li>plików cookie w samym Telegramie (Bot nie ustawia cookie po stronie użytkownika)</li>
   </ul>
 
   <h3>3. Jak i kiedy zbieramy dane</h3>
   <ul>
-    <li><strong>Od użytkownika:</strong> imię, data urodzenia, strefa czasowa, harmonogram, data urodzenia partnera, wybór języka, interakcje z funkcjami</li>
-    <li><strong>Z Telegrama:</strong> Telegram ID; ustawienie języka (do podpowiedzi UI); opcjonalnie lokalizacja; sygnały blokady/odblokowania</li>
-    <li><strong>Automatycznie:</strong> znaczniki czasu, flagi subskrypcji/funkcji, klucze wysyłek oraz ograniczone logi operacyjne</li>
+    <li><strong>Od użytkownika:</strong> imię, data urodzenia, strefa czasowa, harmonogram, data urodzenia partnera, wybór języka,
+      interakcje z funkcjami oraz Tak/Nie / rezygnacja z Advent, gdy funkcja jest oferowana</li>
+    <li><strong>Z Telegrama:</strong> Telegram ID; ustawienie języka (do ustalenia UI przy rejestracji); opcjonalnie lokalizacja; sygnały blokady/odblokowania</li>
+    <li><strong>Automatycznie:</strong> znaczniki czasu, flagi subskrypcji/funkcji, klucze wysyłek, metadane dostaw/zdarzeń Advent oraz ograniczone logi operacyjne</li>
   </ul>
   <p>
     Podanie Telegram ID (automatycznie), imienia i daty urodzenia jest niezbędne do świadczenia spersonalizowanej usługi.
@@ -620,8 +701,9 @@
     <li>zarządzanie subskrypcjami powiadomień (art. 6 ust. 1 lit. b GDPR)</li>
     <li>obliczanie zgodności i limit darmowego użytkowania (art. 6 ust. 1 lit. b GDPR)</li>
     <li>Kanał pieniężny, porady finansowe i Talenty (art. 6 ust. 1 lit. b GDPR)</li>
+    <li>udział w Kalendarzu adwentowym, spersonalizowane wiadomości kampanii i związana wysyłka (art. 6 ust. 1 lit. b GDPR)</li>
     <li>bezpieczeństwo, stabilność i diagnostyka, w tym ograniczone logowanie Telegram ID (art. 6 ust. 1 lit. f GDPR)</li>
-    <li>wewnętrzna, zagregowana statystyka (art. 6 ust. 1 lit. f GDPR)</li>
+    <li>wewnętrzna, zagregowana statystyka, w tym metryki Advent (art. 6 ust. 1 lit. f GDPR)</li>
     <li>monitorowanie aktywności i statusu blokady na potrzeby wysyłek (art. 6 ust. 1 lit. f GDPR)</li>
     <li>wysyłka komunikatów serwisowych administratora (art. 6 ust. 1 lit. f GDPR)</li>
   </ul>
@@ -644,7 +726,8 @@
     Użytkownik może wnieść sprzeciw (art. 21 GDPR), kontaktując się mailowo.
   </p>
   <p>
-    <strong>Daty urodzenia</strong> służą do obliczeń numerologicznych/arkanów i personalizacji wiadomości.
+    <strong>Daty urodzenia</strong> służą do obliczeń numerologicznych/arkanów i personalizacji wiadomości,
+    w tym kodów wyników Kalendarza adwentowego, jeśli dołączysz do kampanii.
     Nie służą weryfikacji dokumentów tożsamości, ocenie kredytowej ani sprzedaży profili reklamodawcom.
   </p>
   <p>Dane <strong>nie są sprzedawane</strong> i <strong>nie są wykorzystywane do marketingu</strong> podmiotów trzecich.</p>
@@ -690,11 +773,14 @@
     <li><strong>subskrypcje i statusy raportów:</strong> do usunięcia konta lub dezaktywacji funkcji</li>
     <li><strong>dane sprawdzeń zgodności:</strong> do usunięcia lub zakończenia usługi; do limitu brane są sprawdzenia z <strong>ostatnich 30 dni</strong></li>
     <li><strong>wskaźniki Kanału pieniężnego, talentów i porad finansowych:</strong> do usunięcia konta lub zakończenia usługi</li>
+    <li><strong>dane Kalendarza adwentowego</strong> (status subskrypcji, dostawy, zdarzenia, kody wyników, subject key):
+      do wniosku o usunięcie, zakończenia kampanii/modułu i usunięcia danych albo zakończenia usługi.
+      Odejście z kampanii wstrzymuje przyszłe wysyłki Advent, ale <strong>nie</strong> kasuje samoistnie historii Advent</li>
     <li><strong>dane aktywności i zdarzeń odblokowania:</strong> do usunięcia konta; zablokowanie Bota <strong>nie</strong> jest usunięciem</li>
     <li><strong>konta zablokowane lub długo nieaktywne:</strong> <strong>nie</strong> są usuwane automatycznie; pozostają do wniosku o usunięcie lub zakończenia usługi</li>
     <li><strong>logi techniczne:</strong> przez okres niezbędny do bezpieczeństwa i diagnostyki (zwykle do kilku miesięcy, chyba że dłuższy okres jest wymagany)</li>
     <li><strong>zagregowana statystyka</strong> bez identyfikacji użytkownika może być przechowywana dłużej; w szczególności
-      zagregowane sumy częstotliwości arkanów mogą pozostać po usunięciu konta, bo nie identyfikują użytkownika</li>
+      zagregowane sumy częstotliwości arkanów oraz agregaty panelu Advent mogą pozostać po usunięciu konta, bo nie identyfikują użytkownika</li>
     <li><strong>kopie zapasowe:</strong> infrastrukturalne lub operacyjne backupy mogą przechowywać kopie przez ograniczony czas po usunięciu z aktywnej bazy; dążymy do tego, by usuniętych kont nie przywracać do aktywnego użytku</li>
   </ul>
 
@@ -707,9 +793,10 @@
     <li>ograniczenia przetwarzania</li>
     <li>przenoszenia danych</li>
     <li>wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie (w tym komunikatów serwisowych)</li>
-    <li>wyłączenia subskrypcji powiadomień w sekcji subskrypcji</li>
+    <li>wyłączenia subskrypcji powiadomień w sekcji subskrypcji (w tym Advent, gdy jest oferowany)</li>
     <li>wniosku o usunięcie, aby zatrzymać przetwarzanie konta w Bocie (§ 10). Samo „cofnięcie zgody”
-      na zapoznanie się z Polityką <strong>nie</strong> usuwa automatycznie danych</li>
+      na zapoznanie się z Polityką <strong>nie</strong> usuwa automatycznie danych.
+      Odejście z Advent także <strong>nie</strong> usuwa samoistnie konta ani całej historii Advent</li>
   </ul>
   <p>
     Aby skorzystać z praw, napisz na
@@ -744,15 +831,16 @@
     <li>Możemy poprosić o krótkie potwierdzenie z czatu Telegram z Botem, aby zweryfikować, że kontrolujesz konto.</li>
     <li>Po weryfikacji przygotowujemy kopię danych osobowych z bazy Bota. Zazwyczaj obejmuje to pola profilu
       (np. imię, data urodzenia, strefa czasowa, język, godzina wysyłki, czas potwierdzenia Polityki),
-      flagi subskrypcji i funkcji, przechowywane znaczniki aktywności oraz historię sprawdzeń zgodności
-      powiązaną z kontem (w tym wprowadzone daty partnerów i wyniki).</li>
+      flagi subskrypcji i funkcji, przechowywane znaczniki aktywności, historię sprawdzeń zgodności
+      powiązaną z kontem (w tym wprowadzone daty partnerów i wyniki) oraz — jeśli korzystałeś z Advent —
+      status subskrypcji Advent, historię dostaw/zdarzeń i zapisane kody wyników powiązane z Tobą.</li>
     <li>Przesyłamy kopię e-mailem, zwykle jako plik strukturalny (np. <strong>JSON</strong> lub prosta tabela)
       albo — jeśli wygodniej — jako czytelny tekst w odpowiedzi. Wnioski o przenoszenie, o ile to możliwe,
       realizujemy w ustrukturyzowanym, powszechnie używanym formacie nadającym się do odczytu maszynowego.</li>
   </ol>
   <p>
-    Zagregowana statystyka, która Cię nie identyfikuje (np. sumy częstotliwości arkanów), nie wchodzi w pakiet
-    dostępu/przenoszenia. Dane przetwarzane wyłącznie przez Telegram po stronie Telegrama należy wnioskować
+    Zagregowana statystyka, która Cię nie identyfikuje (np. sumy częstotliwości arkanów lub agregaty panelu Advent),
+    nie wchodzi w pakiet dostępu/przenoszenia. Dane przetwarzane wyłącznie przez Telegram po stronie Telegrama należy wnioskować
     u Telegrama według jego polityki.
   </p>
 
@@ -766,7 +854,12 @@
     <li>Możemy poprosić o krótkie potwierdzenie z czatu Telegram z Botem, aby zweryfikować, że kontrolujesz konto.</li>
     <li>Po weryfikacji usuwamy rekord użytkownika z aktywnej bazy. Powiązana historia sprawdzeń zgodności
       i zdarzeń odblokowania jest usuwana razem z nim.</li>
-    <li>Zagregowana statystyka, która nie identyfikuje użytkownika (np. sumy częstotliwości arkanów), może pozostać.</li>
+    <li>Dla Advent: usuwamy lub anonimizujemy rekordy Advent powiązane z Tobą, tak by nie były już powiązane
+      z żywym Telegram ID. Technicznie wiersze Advent są zaprojektowane tak, że pole Telegram ID może zostać wyczyszczone,
+      a <strong>pseudonimowy subject key</strong> oraz metadane dostaw/zdarzeń kampanii mogą pozostać dla spójności kampanii
+      i zagregowanej statystyki. Na wniosek usuniemy lub dalej wyczyścimy wiersze Advent dające się do Ciebie przypisać, o ile to możliwe.
+      Odejście z Advent w Bocie <strong>nie</strong> jest usunięciem konta.</li>
+    <li>Zagregowana statystyka, która nie identyfikuje użytkownika (np. sumy częstotliwości arkanów lub agregaty panelu Advent), może pozostać.</li>
     <li>Kopie w backupach lub logach technicznych mogą pozostać przez ograniczony okres retencji (§ 7).</li>
     <li>Zablokowanie lub wyciszenie Bota <strong>nie</strong> jest usunięciem danych.</li>
   </ol>
@@ -780,6 +873,8 @@
     <li>obliczeń Kanału pieniężnego i porad na podstawie daty urodzenia</li>
     <li>doboru codziennych porad finansowych</li>
     <li>obliczania talentów na podstawie daty urodzenia</li>
+    <li>gdy Advent jest włączony: obliczania kodów wyników dni Advent z daty urodzenia (a czasem strefy czasowej),
+      planowania wiadomości Advent oraz wysyłki main / reveal / closing</li>
     <li>planowania i wysyłki wiadomości według strefy czasowej i godziny</li>
   </ul>
   <p>
@@ -813,7 +908,8 @@
 
   <h3>14. Charakter usługi i wiek użytkowników</h3>
   <p>
-    Bot ma charakter <strong>informacyjno-rozrywkowy</strong>. Treści nie stanowią porady medycznej, prawnej,
+    Bot ma charakter <strong>informacyjno-rozrywkowy</strong>. Treści — w tym raporty numerologiczne, zgodność,
+    Kanał pieniężny, porady, talenty oraz teksty Kalendarza adwentowego — nie stanowią porady medycznej, prawnej,
     finansowej, inwestycyjnej, psychologicznej ani relacyjnej.
   </p>
   <p>
@@ -949,7 +1045,35 @@
     числовой результат — показывается текстовое описание.
   </p>
 
-  <h3>2.6. Активность и технические данные</h3>
+  <h3>2.6. Адвент-календарь (сезонная кампания)</h3>
+  <p>
+    Когда функция Адвент-календаря включена, зарегистрированным пользователям может быть предложено
+    участвовать во временной кампании (ежедневные сообщения, опциональный «reveal» и завершающее сообщение).
+    Участие добровольное. Да / Нет в Advent — это <strong>только участие в кампании</strong>,
+    а <strong>не</strong> повторное принятие настоящей Политики (действует «Согласен» с онбординга).
+  </p>
+  <ul>
+    <li><strong>Статус подписки на кампанию</strong> — активна / отклонена / отменена и связанные метки времени</li>
+    <li><strong>Язык кампании</strong> для сообщений Advent</li>
+    <li><strong>Псевдонимный subject key</strong> — технический HMAC от id кампании и Telegram ID
+      (с секретом оператора); нужен для уникальности и аналитики кампании, в том числе если связь с живым Telegram ID позже уберут</li>
+    <li><strong>Метаданные доставки и рассылки</strong> — статусы main/reveal/closing, claim-токены, попытки, ошибки, retry, id сообщений Telegram</li>
+    <li><strong>Вовлечённость reveal</strong> — время первого клика и число кликов</li>
+    <li><strong>Сохранённые коды нумерологического результата</strong> — идентификатор расчёта и целое значение,
+      вычисленные из даты рождения в профиле (а для некоторых дней также из часового пояса). Advent <strong>не</strong>
+      хранит вторую копию даты рождения или имени в таблицах Advent</li>
+    <li><strong>События воронки / аналитики</strong> — например показ приглашения, создание/отклонение/отмена подписки,
+      успех/ошибка отправок, клик по reveal (может включать ограниченный технический payload, например claim token)</li>
+    <li><strong>Агрегированная статистика панели Advent</strong> — воронка и доставки без перечисления отдельных пользователей в ответе API</li>
+  </ul>
+  <p>
+    Персонализация Advent использует уже сохранённые данные профиля (прежде всего дату рождения и часовой пояс).
+    Тексты дней — контент приложения; Бот не хранит постоянно полный HTML каждого Advent-сообщения как архив на пользователя.
+    Можно выйти из кампании в Боте; это останавливает будущие Advent-рассылки, но <strong>само по себе не стирает</strong> историю Advent.
+    Модуль временный и может быть отключён или удалён — тогда данные кампании могут быть удалены.
+  </p>
+
+  <h3>2.7. Активность и технические данные</h3>
   <ul>
     <li>Дата последней активности в Боте</li>
     <li>Статус активности аккаунта в Боте</li>
@@ -958,7 +1082,7 @@
     <li><strong>Технические логи сервера</strong> — могут содержать Telegram ID, сообщения об ошибках и метки времени
       (например при /start или при сбоях рассылки). Используются для безопасности и диагностики; хранятся столько,
       сколько нужно для этих целей, с учётом срока хранения логов у хостинг-провайдера</li>
-    <li><strong>Внутренняя агрегированная статистика</strong> использования сервиса</li>
+    <li><strong>Внутренняя агрегированная статистика</strong> использования сервиса (включая метрики Advent)</li>
     <li><strong>Сервисные сообщения администратора</strong> (<code>/broadcast</code>) — это не реклама третьих лиц</li>
   </ul>
   <p>
@@ -969,7 +1093,7 @@
     Удаление данных сейчас выполняется только по запросу на e-mail (в Боте нет команды удаления аккаунта).
   </p>
 
-  <h3>2.7. Чего бот не хранит</h3>
+  <h3>2.8. Чего бот не хранит</h3>
   <ul>
     <li>ник / username пользователя в Telegram</li>
     <li>пароли, платёжные реквизиты, паспортные данные</li>
@@ -978,14 +1102,16 @@
     <li>историю личной переписки вне прямого взаимодействия с Ботом</li>
     <li>сведения о доходах, банковских счетах и транзакциях</li>
     <li>постоянный числовой результат расчёта талантов</li>
+    <li>вторую копию даты рождения или имени в таблицах Advent (Advent хранит коды результатов и использует дату из профиля)</li>
     <li>файлы cookie в самом Telegram (Бот не устанавливает cookie на стороне пользователя)</li>
   </ul>
 
   <h3>3. Как и когда собираются данные</h3>
   <ul>
-    <li><strong>От пользователя:</strong> имя, дата рождения, часовой пояс, расписание, дата рождения партнёра, выбор языка, взаимодействие с функциями</li>
-    <li><strong>От Telegram:</strong> Telegram ID; язык клиента (для подсказки языка интерфейса); при необходимости геолокация; сигналы блокировки/разблокировки</li>
-    <li><strong>Автоматически:</strong> метки времени, флаги подписок/функций, технические ключи отправок и ограниченные операционные логи</li>
+    <li><strong>От пользователя:</strong> имя, дата рождения, часовой пояс, расписание, дата рождения партнёра, выбор языка,
+      взаимодействие с функциями, а также Да/Нет / отписка от Advent, когда функция предлагается</li>
+    <li><strong>От Telegram:</strong> Telegram ID; язык клиента (для установки языка интерфейса при регистрации); при необходимости геолокация; сигналы блокировки/разблокировки</li>
+    <li><strong>Автоматически:</strong> метки времени, флаги подписок/функций, технические ключи отправок, метаданные доставок/событий Advent и ограниченные операционные логи</li>
   </ul>
   <p>
     Указание Telegram ID (автоматически), имени и даты рождения необходимо для персонализированного сервиса.
@@ -1001,8 +1127,9 @@
     <li>управление подписками на уведомления (ст. 6(1)(b) GDPR)</li>
     <li>расчёт совместимости и лимит бесплатного использования (ст. 6(1)(b) GDPR)</li>
     <li>Денежный канал, финансовые советы и «Таланты» (ст. 6(1)(b) GDPR)</li>
+    <li>участие в Адвент-календаре, персонализированные сообщения кампании и связанная рассылка (ст. 6(1)(b) GDPR)</li>
     <li>безопасность, стабильность и диагностика, включая ограниченное логирование Telegram ID (ст. 6(1)(f) GDPR)</li>
-    <li>внутренняя агрегированная статистика (ст. 6(1)(f) GDPR)</li>
+    <li>внутренняя агрегированная статистика, включая метрики Advent (ст. 6(1)(f) GDPR)</li>
     <li>отслеживание активности и статуса блокировки для корректной работы рассылок (ст. 6(1)(f) GDPR)</li>
     <li>отправка сервисных сообщений администратора (ст. 6(1)(f) GDPR)</li>
   </ul>
@@ -1025,7 +1152,8 @@
     Пользователь может заявить возражение (ст. 21 GDPR), написав на e-mail.
   </p>
   <p>
-    <strong>Даты рождения</strong> используются для нумерологических расчётов/арканов и персонализации сообщений.
+    <strong>Даты рождения</strong> используются для нумерологических расчётов/арканов и персонализации сообщений,
+    в том числе кодов результатов Адвент-календаря, если вы присоединяетесь к кампании.
     Они не используются для проверки документов, кредитного скоринга или продажи профилей рекламодателям.
   </p>
   <p>Данные <strong>не продаются</strong> и <strong>не используются для рекламы</strong> третьих лиц.</p>
@@ -1073,11 +1201,14 @@
     <li><strong>подписки и статусы отчётов:</strong> до удаления аккаунта или отключения функционала</li>
     <li><strong>данные проверок совместимости:</strong> до удаления или прекращения сервиса; для лимита учитываются проверки за <strong>последние 30 дней</strong></li>
     <li><strong>признаки Денежного канала, талантов и финансовых советов:</strong> до удаления аккаунта или прекращения сервиса</li>
+    <li><strong>данные Адвент-календаря</strong> (статус подписки, доставки, события, коды результатов, subject key):
+      до запроса на удаление, окончания кампании/модуля и удаления данных либо прекращения сервиса.
+      Выход из кампании останавливает будущие Advent-рассылки, но <strong>сам по себе не стирает</strong> историю Advent</li>
     <li><strong>данные активности и событий разблокировки:</strong> до удаления аккаунта; блокировка Бота <strong>не</strong> означает удаление</li>
     <li><strong>заблокированные или давно неактивные аккаунты:</strong> <strong>не</strong> удаляются автоматически; хранятся до запроса на удаление или прекращения сервиса</li>
     <li><strong>технические логи:</strong> в течение срока, необходимого для безопасности и диагностики (обычно до нескольких месяцев, если иное не требуется)</li>
     <li><strong>агрегированная статистика</strong> без идентификации пользователя может храниться дольше; в частности,
-      агрегированные итоги частоты арканов могут остаться после удаления аккаунта, поскольку они вас не идентифицируют</li>
+      агрегированные итоги частоты арканов и агрегаты панели Advent могут остаться после удаления аккаунта, поскольку они вас не идентифицируют</li>
     <li><strong>резервные копии:</strong> инфраструктурные или операционные бэкапы могут хранить копии ограниченное время
       после удаления из активной базы; мы стремимся не восстанавливать удалённые аккаунты в активное использование</li>
   </ul>
@@ -1091,9 +1222,10 @@
     <li>ограничение обработки</li>
     <li>переносимость данных</li>
     <li>возражение против обработки на основании законного интереса (включая сервисные сообщения)</li>
-    <li>отключение подписок на уведомления в разделе подписок</li>
+    <li>отключение подписок на уведомления в разделе подписок (включая Advent, когда он предлагается)</li>
     <li>запрос на удаление, чтобы остановить обработку аккаунта в Боте (§ 10). Сам по себе «отзыв согласия»
-      на ознакомление с Политикой <strong>не</strong> удаляет данные автоматически</li>
+      на ознакомление с Политикой <strong>не</strong> удаляет данные автоматически.
+      Выход из Advent также <strong>сам по себе не удаляет</strong> аккаунт и всю историю Advent</li>
   </ul>
   <p>
     Для реализации прав:
@@ -1128,15 +1260,16 @@
     <li>Мы можем попросить короткое подтверждение из чата Telegram с Ботом, чтобы убедиться, что аккаунт ваш.</li>
     <li>После проверки готовим копию персональных данных из базы Бота. Обычно это поля профиля
       (например имя, дата рождения, часовой пояс, язык, время рассылки, время подтверждения Политики),
-      флаги подписок и функций, хранимые метки активности и история проверок совместимости,
-      связанная с аккаунтом (включая введённые даты партнёров и результаты).</li>
+      флаги подписок и функций, хранимые метки активности, история проверок совместимости,
+      связанная с аккаунтом (включая введённые даты партнёров и результаты), а также — если вы пользовались Advent —
+      статус подписки Advent, история доставок/событий и сохранённые коды результатов, связанные с вами.</li>
     <li>Отправляем копию по e-mail, обычно структурированным файлом (например <strong>JSON</strong> или простая таблица)
       либо — если удобнее — понятным текстом в ответе. Запросы на переносимость по возможности выполняем
       в структурированном, распространённом машиночитаемом формате.</li>
   </ol>
   <p>
-    Агрегированная статистика, которая вас не идентифицирует (например итоги частоты арканов), не входит
-    в пакет доступа/переносимости. Данные, которые обрабатывает только Telegram на своей стороне,
+    Агрегированная статистика, которая вас не идентифицирует (например итоги частоты арканов или агрегаты панели Advent),
+    не входит в пакет доступа/переносимости. Данные, которые обрабатывает только Telegram на своей стороне,
     нужно запрашивать у Telegram по его политике.
   </p>
 
@@ -1150,7 +1283,12 @@
     <li>Мы можем попросить короткое подтверждение из чата Telegram с Ботом, чтобы убедиться, что аккаунт ваш.</li>
     <li>После проверки удаляем запись пользователя из активной базы. Связанная история проверок совместимости
       и событий разблокировки удаляется вместе с ней.</li>
-    <li>Агрегированная статистика, которая вас больше не идентифицирует (например, итоги частоты арканов), может остаться.</li>
+    <li>Для Advent: удаляем или анонимизируем связанные с вами записи Advent, чтобы они больше не были привязаны
+      к живому Telegram ID. Технически строки Advent устроены так, что поле Telegram ID может быть очищено,
+      а <strong>псевдонимный subject key</strong> и метаданные доставок/событий кампании могут остаться для целостности кампании
+      и агрегированной статистики. По запросу мы также удалим или дополнительно очистим строки Advent, относимые к вам, насколько это возможно.
+      Выход из Advent в Боте <strong>не</strong> означает удаление аккаунта.</li>
+    <li>Агрегированная статистика, которая вас больше не идентифицирует (например, итоги частоты арканов или агрегаты панели Advent), может остаться.</li>
     <li>Копии в бэкапах или технических логах могут сохраняться ограниченное время (§ 7).</li>
     <li>Блокировка или отключение уведомлений Бота <strong>не</strong> означает удаление данных.</li>
   </ol>
@@ -1164,6 +1302,8 @@
     <li>расчётов Денежного канала и советов на основе даты рождения</li>
     <li>подбора ежедневных финансовых советов</li>
     <li>расчёта талантов на основе даты рождения</li>
+    <li>когда Advent включён: расчёта кодов результатов дней Advent по дате рождения (и иногда часовому поясу),
+      планирования Advent-сообщений и отправки main / reveal / closing</li>
     <li>планирования и отправки сообщений по часовому поясу и времени</li>
   </ul>
   <p>
@@ -1197,7 +1337,8 @@
 
   <h3>14. Характер сервиса и возраст пользователей</h3>
   <p>
-    Бот носит <strong>информационно-развлекательный</strong> характер. Содержание не является
+    Бот носит <strong>информационно-развлекательный</strong> характер. Содержание — включая нумерологические отчёты,
+    совместимость, Денежный канал, советы, таланты и тексты Адвент-календаря — не является
     медицинской, юридической, финансовой, инвестиционной или психологической консультацией
     и не является консультацией по вопросам отношений.
   </p>
